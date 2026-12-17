@@ -16,6 +16,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Geisha Fan",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Tetsubin",
     "rarity_percent": 0.4
   },
@@ -82,6 +86,10 @@
   {
     "name": "Cap",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Pencil",
+    "rarity_percent": 0.2
   },
   {
     "name": "Strawberry",
@@ -168,6 +176,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Elephant",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Melon",
     "rarity_percent": 0.4
   },
@@ -228,6 +240,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Royal Crown",
+    "rarity_percent": 0.7
+  },
+  {
     "name": "Knight",
     "rarity_percent": 0.7
   },
@@ -242,6 +258,10 @@
   {
     "name": "Crown",
     "rarity_percent": 0.7
+  },
+  {
+    "name": "Pearl",
+    "rarity_percent": 0.2
   },
   {
     "name": "Illuminati",
@@ -276,12 +296,20 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Sparks",
+    "rarity_percent": 0.7
+  },
+  {
     "name": "Fehu Rune",
     "rarity_percent": 0.4
   },
   {
     "name": "Beetle",
     "rarity_percent": 0.7
+  },
+  {
+    "name": "Tie",
+    "rarity_percent": 0.2
   },
   {
     "name": "Pomegranate",
@@ -324,6 +352,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Ouroboros",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Money Bag",
     "rarity_percent": 0.2
   },
@@ -346,6 +378,10 @@
   {
     "name": "Bubbles",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Wepwawet",
+    "rarity_percent": 0.2
   },
   {
     "name": "Trinity Knot",
@@ -424,6 +460,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Jolly Roger",
+    "rarity_percent": 0.7
+  },
+  {
     "name": "Battle Axe",
     "rarity_percent": 0.4
   },
@@ -454,6 +494,10 @@
   {
     "name": "Greek Helmet",
     "rarity_percent": 0.7
+  },
+  {
+    "name": "Porrige",
+    "rarity_percent": 0.4
   },
   {
     "name": "Kudu Totem",
@@ -540,6 +584,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Magic Vial",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Heraldic Lily",
     "rarity_percent": 0.7
   },
@@ -548,12 +596,12 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Baphomet",
-    "rarity_percent": 0.2
+    "name": "Pumpkin Coach",
+    "rarity_percent": 0.7
   },
   {
-    "name": "Bastet",
-    "rarity_percent": 0.4
+    "name": "Baphomet",
+    "rarity_percent": 0.2
   },
   {
     "name": "Celtic Wolf",
@@ -592,6 +640,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Kitsune",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Tree of Life",
     "rarity_percent": 0.7
   },
@@ -621,6 +673,10 @@
   },
   {
     "name": "Mafdet",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Yogi Shaman",
     "rarity_percent": 0.7
   },
   {
