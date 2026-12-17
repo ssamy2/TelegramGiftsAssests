@@ -180,8 +180,16 @@
     "rarity_percent": 0.6
   },
   {
+    "name": "Loveberry",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Flying Heart",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Heartbeat",
+    "rarity_percent": 0.4
   },
   {
     "name": "Patched Heart",
@@ -324,10 +332,6 @@
     "rarity_percent": 0.6
   },
   {
-    "name": "Scarab",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Conch",
     "rarity_percent": 0.2
   },
@@ -376,6 +380,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Jellyfish",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Toy Bucket",
     "rarity_percent": 0.2
   },
@@ -409,6 +417,10 @@
   },
   {
     "name": "Shark Knife",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Dolphin",
     "rarity_percent": 0.2
   },
   {
@@ -457,10 +469,6 @@
   },
   {
     "name": "Sea Horse",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Pineapple",
     "rarity_percent": 0.2
   },
   {
@@ -522,6 +530,10 @@
   {
     "name": "Cupcake",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Chili Pepper",
+    "rarity_percent": 0.2
   },
   {
     "name": "Cobra",
@@ -624,10 +636,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Mannaz Rune",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Monstera",
     "rarity_percent": 0.2
   },
@@ -710,6 +718,10 @@
   {
     "name": "Love Lock",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Coconut",
+    "rarity_percent": 0.2
   },
   {
     "name": "Coin",
@@ -808,15 +820,19 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Bull of Heaven",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Ram of Amun",
     "rarity_percent": 0.2
   },
   {
     "name": "Celtic Cross",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Golden Scarab",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Alkonost",
     "rarity_percent": 0.2
   }
 ]
