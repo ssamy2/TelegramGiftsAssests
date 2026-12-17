@@ -36,6 +36,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Tetsubin",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Wagasa",
     "rarity_percent": 0.5
   },
@@ -132,6 +136,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Star",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Skull",
     "rarity_percent": 0.5
   },
@@ -176,11 +184,11 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "The Eye",
-    "rarity_percent": 0.4
+    "name": "Garden Pot",
+    "rarity_percent": 0.2
   },
   {
-    "name": "Scarab",
+    "name": "The Eye",
     "rarity_percent": 0.4
   },
   {
@@ -190,10 +198,6 @@
   {
     "name": "Calm Wolf",
     "rarity_percent": 0.2
-  },
-  {
-    "name": "Wolf Rage",
-    "rarity_percent": 0.5
   },
   {
     "name": "Handset",
@@ -220,12 +224,20 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Acorn",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Coin Purse",
     "rarity_percent": 0.5
   },
   {
     "name": "Bottlenose",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Sauron",
+    "rarity_percent": 0.2
   },
   {
     "name": "Shark Knife",
@@ -236,8 +248,8 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Shooting Star",
-    "rarity_percent": 0.5
+    "name": "Birthday Cake",
+    "rarity_percent": 0.4
   },
   {
     "name": "Ice Pop",
@@ -268,6 +280,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Bread",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Pizza Slice",
     "rarity_percent": 0.5
   },
@@ -296,6 +312,14 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Glasses",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Mask",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Light Bulb",
     "rarity_percent": 0.2
   },
@@ -306,6 +330,10 @@
   {
     "name": "Gift Box",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Pyramid",
+    "rarity_percent": 0.5
   },
   {
     "name": "Royal Crown",
@@ -329,6 +357,14 @@
   },
   {
     "name": "Sword",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Moon",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "UFO",
     "rarity_percent": 0.2
   },
   {
@@ -392,12 +428,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Cactus",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Genie Lamp",
     "rarity_percent": 0.4
   },
   {
     "name": "Champagne",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Wreath",
+    "rarity_percent": 0.4
   },
   {
     "name": "Twin Peaks",
@@ -488,15 +532,15 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Aztec Totem",
-    "rarity_percent": 0.4
-  },
-  {
     "name": "Silver Ibis",
     "rarity_percent": 0.2
   },
   {
     "name": "Anubis",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Griffon",
     "rarity_percent": 0.4
   },
   {
@@ -532,12 +576,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Fried Egg",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Flag",
     "rarity_percent": 0.5
   },
   {
     "name": "Thor Hammer",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Jolly Roger",
+    "rarity_percent": 0.5
   },
   {
     "name": "Egg",
@@ -554,6 +606,14 @@
   {
     "name": "Pirate Scull",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Ribeye Steak",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Imperial Lion",
+    "rarity_percent": 0.2
   },
   {
     "name": "Jörmungandr",
@@ -578,6 +638,10 @@
   {
     "name": "Winged Helm",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Bascinet",
+    "rarity_percent": 0.5
   },
   {
     "name": "Spellbook",
@@ -612,6 +676,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Fishing Hook",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Wise Raven",
     "rarity_percent": 0.4
   },
@@ -620,8 +688,8 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Heater Shield",
-    "rarity_percent": 0.4
+    "name": "Crystal",
+    "rarity_percent": 0.2
   },
   {
     "name": "Tsunami",
@@ -634,6 +702,10 @@
   {
     "name": "Full Moon",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Beer",
+    "rarity_percent": 0.2
   },
   {
     "name": "Double Axe",
@@ -652,12 +724,20 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Evil Dragon",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Magic Vial",
     "rarity_percent": 0.5
   },
   {
     "name": "Heraldic Lily",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Horseshoe",
+    "rarity_percent": 0.4
   },
   {
     "name": "Sea Dragon",
@@ -692,10 +772,6 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Lion King",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Kitsune",
     "rarity_percent": 0.4
   },
@@ -708,12 +784,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Tribal Shield",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "White Deer",
     "rarity_percent": 0.4
   },
   {
     "name": "Sumerian Bird",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Pegasus",
+    "rarity_percent": 0.2
   },
   {
     "name": "Mafdet",
