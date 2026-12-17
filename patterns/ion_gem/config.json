@@ -8,6 +8,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Shinto Shrine",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Paper Lantern",
     "rarity_percent": 0.5
   },
@@ -16,12 +20,12 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Origami",
-    "rarity_percent": 0.5
+    "name": "Teru Bōzu",
+    "rarity_percent": 0.4
   },
   {
-    "name": "Lotus Flower",
-    "rarity_percent": 0.2
+    "name": "Origami",
+    "rarity_percent": 0.5
   },
   {
     "name": "Geisha Fan",
@@ -32,8 +36,20 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Wagasa",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Kitsune Mask",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Paper Crane",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Sakura Flower",
+    "rarity_percent": 0.2
   },
   {
     "name": "Planet",
@@ -42,6 +58,10 @@
   {
     "name": "Trophy",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Star",
+    "rarity_percent": 0.4
   },
   {
     "name": "Lovely Kiss",
@@ -104,10 +124,6 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Piñata",
-    "rarity_percent": 0.5
-  },
-  {
     "name": "Pear",
     "rarity_percent": 0.5
   },
@@ -116,15 +132,27 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Conch",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Car",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Hermit Shell",
+    "rarity_percent": 0.2
   },
   {
     "name": "Coffee Bean",
     "rarity_percent": 0.5
   },
   {
-    "name": "Dessert",
+    "name": "Calm Wolf",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Wolf Rage",
     "rarity_percent": 0.4
   },
   {
@@ -136,7 +164,11 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Cursor",
+    "name": "Ghost",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Tulip",
     "rarity_percent": 0.4
   },
   {
@@ -158,6 +190,10 @@
   {
     "name": "Piggy Bank",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Shooting Star",
+    "rarity_percent": 0.4
   },
   {
     "name": "Plum",
@@ -188,10 +224,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Ink Pen",
-    "rarity_percent": 0.4
-  },
-  {
     "name": "Fish",
     "rarity_percent": 0.5
   },
@@ -208,12 +240,20 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Cicada",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Bread",
     "rarity_percent": 0.5
   },
   {
     "name": "Ladybug",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Turtle",
+    "rarity_percent": 0.2
   },
   {
     "name": "Glasses",
@@ -246,6 +286,10 @@
   {
     "name": "Knight",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Crusader",
+    "rarity_percent": 0.2
   },
   {
     "name": "Sword",
@@ -300,6 +344,14 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Like",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Hammerhead",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Jumbo Pencil",
     "rarity_percent": 0.4
   },
@@ -320,6 +372,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "PC Mouse",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Mushroom",
     "rarity_percent": 0.4
   },
@@ -330,6 +386,10 @@
   {
     "name": "Genie Lamp",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Love Letter",
+    "rarity_percent": 0.4
   },
   {
     "name": "Champagne",
@@ -357,6 +417,10 @@
   },
   {
     "name": "Turkey",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Coconut",
     "rarity_percent": 0.5
   },
   {
@@ -444,6 +508,14 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Anubis",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Griffon",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Crusader Cross",
     "rarity_percent": 0.2
   },
@@ -464,12 +536,12 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Aztec Falcon",
-    "rarity_percent": 0.5
+    "name": "Novus Ordo",
+    "rarity_percent": 0.4
   },
   {
-    "name": "Eye of Horus",
-    "rarity_percent": 0.2
+    "name": "Aztec Falcon",
+    "rarity_percent": 0.5
   },
   {
     "name": "Mustang",
@@ -480,12 +552,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Valkyrie",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Hersir",
     "rarity_percent": 0.4
   },
   {
     "name": "Thunderbird",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Thor Hammer",
+    "rarity_percent": 0.5
   },
   {
     "name": "Jolly Roger",
@@ -520,12 +600,12 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Greek Helmet",
+    "name": "Trickster Fox",
     "rarity_percent": 0.2
   },
   {
-    "name": "Flower Sun",
-    "rarity_percent": 0.5
+    "name": "Greek Helmet",
+    "rarity_percent": 0.2
   },
   {
     "name": "Piranha",
@@ -534,10 +614,6 @@
   {
     "name": "Porrige",
     "rarity_percent": 0.5
-  },
-  {
-    "name": "Kudu Totem",
-    "rarity_percent": 0.4
   },
   {
     "name": "Winged Helm",
@@ -564,6 +640,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Ancient Urn",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Warhorse",
     "rarity_percent": 0.5
   },
@@ -585,6 +665,10 @@
   },
   {
     "name": "Ice Cream",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Rooster",
     "rarity_percent": 0.2
   },
   {
@@ -614,6 +698,10 @@
   {
     "name": "Jewel",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Crystal",
+    "rarity_percent": 0.5
   },
   {
     "name": "Telescope",
@@ -688,8 +776,16 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Inca Sun",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Firebird",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Moon Eagle",
+    "rarity_percent": 0.2
   },
   {
     "name": "Nordic Wolf",
@@ -700,11 +796,19 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Tree of Life",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Eikthyrnir",
     "rarity_percent": 0.5
   },
   {
     "name": "Tribal Shield",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "White Deer",
     "rarity_percent": 0.2
   },
   {
@@ -722,6 +826,14 @@
   {
     "name": "Mafdet",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Yogi Shaman",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Mayan Moth",
+    "rarity_percent": 0.2
   },
   {
     "name": "Spirit Impala",
