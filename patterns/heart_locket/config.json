@@ -1,5 +1,13 @@
 [
   {
+    "name": "Two Katanas",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Shinto Shrine",
+    "rarity_percent": 0.5
+  },
+  {
     "name": "Tetsubin",
     "rarity_percent": 0.4
   },
@@ -16,6 +24,26 @@
     "rarity_percent": 0.6
   },
   {
+    "name": "Party Popper",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Padlock",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Visor",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Fedora",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bobble Hat",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Pith Helmet",
     "rarity_percent": 0.4
   },
@@ -24,15 +52,39 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Carnation",
+    "rarity_percent": 0.6
+  },
+  {
     "name": "Trophy",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Candy",
+    "rarity_percent": 0.5
   },
   {
     "name": "Fleur-de-lis",
     "rarity_percent": 0.5
   },
   {
+    "name": "Spanner",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Conch",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Ghost",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Tulip",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Acorn",
     "rarity_percent": 0.5
   },
   {
@@ -44,28 +96,72 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Melon",
-    "rarity_percent": 0.5
+    "name": "Sauron",
+    "rarity_percent": 0.6
   },
   {
-    "name": "Carrot",
-    "rarity_percent": 0.6
+    "name": "Piggy Bank",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Melon",
+    "rarity_percent": 0.5
   },
   {
     "name": "Royal Crown",
     "rarity_percent": 0.5
   },
   {
-    "name": "Pearl",
-    "rarity_percent": 0.6
+    "name": "UFO",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Like",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Octopus",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Cash",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Mushroom",
+    "rarity_percent": 0.2
   },
   {
     "name": "Pomegranate",
     "rarity_percent": 0.2
   },
   {
+    "name": "Genie Lamp",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Sunflower",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Ring",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Diamond",
+    "rarity_percent": 0.6
+  },
+  {
     "name": "Coconut",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Coin",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Shield",
+    "rarity_percent": 0.4
   },
   {
     "name": "Shell",
@@ -76,16 +172,20 @@
     "rarity_percent": 0.6
   },
   {
-    "name": "Jörmungandr",
-    "rarity_percent": 0.6
+    "name": "Monarch",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Battle Axe",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "War Tiger",
+    "rarity_percent": 0.5
   },
   {
     "name": "Trickster Fox",
     "rarity_percent": 0.5
-  },
-  {
-    "name": "Spider",
-    "rarity_percent": 0.4
   },
   {
     "name": "Ancient Urn",
@@ -96,11 +196,11 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Cow Skull",
-    "rarity_percent": 0.2
+    "name": "Duck Face",
+    "rarity_percent": 0.4
   },
   {
-    "name": "Dagger",
+    "name": "Double Axe",
     "rarity_percent": 0.6
   },
   {
@@ -116,7 +216,19 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Eikthyrnir",
+    "rarity_percent": 0.6
+  },
+  {
     "name": "White Deer",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Phoenix",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Yogi Shaman",
     "rarity_percent": 0.5
   },
   {
@@ -124,7 +236,15 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Bull of Heaven",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Ram of Amun",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Golden Scarab",
+    "rarity_percent": 0.6
   }
 ]
