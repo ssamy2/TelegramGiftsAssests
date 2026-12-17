@@ -64,6 +64,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Police Hat",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Tricorne",
     "rarity_percent": 0.5
   },
@@ -168,8 +172,8 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Skull",
-    "rarity_percent": 0.2
+    "name": "Star",
+    "rarity_percent": 0.5
   },
   {
     "name": "Candy",
@@ -246,6 +250,10 @@
   {
     "name": "Calm Wolf",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Dessert",
+    "rarity_percent": 0.2
   },
   {
     "name": "Wolf Rage",
@@ -576,6 +584,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Ring",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Diamond",
     "rarity_percent": 0.4
   },
@@ -618,6 +630,10 @@
   {
     "name": "Fire",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Shell",
+    "rarity_percent": 0.2
   },
   {
     "name": "Candle",
@@ -720,6 +736,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Jörmungandr",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Watching Sun",
     "rarity_percent": 0.4
   },
@@ -732,6 +752,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Piranha",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Porrige",
     "rarity_percent": 0.4
   },
@@ -742,6 +766,10 @@
   {
     "name": "Crescent",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Spellbook",
+    "rarity_percent": 0.5
   },
   {
     "name": "Flying Dragon",
@@ -782,6 +810,10 @@
   {
     "name": "Fishing Hook",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Old Candle",
+    "rarity_percent": 0.2
   },
   {
     "name": "Sword Fight",
@@ -832,10 +864,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Donut",
-    "rarity_percent": 0.4
-  },
-  {
     "name": "Astronaut",
     "rarity_percent": 0.4
   },
@@ -880,6 +908,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Okami Wolf",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Baphomet",
     "rarity_percent": 0.2
   },
@@ -897,6 +929,10 @@
   },
   {
     "name": "Fenrir",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Firebird",
     "rarity_percent": 0.2
   },
   {
