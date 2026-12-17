@@ -16,6 +16,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Magic Wand",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Rocket",
     "rarity_percent": 0.2
   },
@@ -84,6 +88,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Piñata",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Pear",
     "rarity_percent": 0.2
   },
@@ -110,6 +118,10 @@
   {
     "name": "Car",
     "rarity_percent": 1.0
+  },
+  {
+    "name": "Carambola",
+    "rarity_percent": 0.2
   },
   {
     "name": "Hermit Shell",
@@ -168,11 +180,11 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Cherry",
+    "name": "Cursor",
     "rarity_percent": 0.2
   },
   {
-    "name": "Cursor",
+    "name": "Chili",
     "rarity_percent": 0.2
   },
   {
@@ -225,6 +237,10 @@
   },
   {
     "name": "Ice Pop",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Brain",
     "rarity_percent": 0.2
   },
   {
@@ -318,6 +334,10 @@
   {
     "name": "Turtle",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Rook",
+    "rarity_percent": 0.5
   },
   {
     "name": "Grape",
@@ -564,10 +584,6 @@
     "rarity_percent": 1.0
   },
   {
-    "name": "Maple",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Moose Head",
     "rarity_percent": 0.2
   },
@@ -581,6 +597,10 @@
   },
   {
     "name": "Unicorn",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Sun",
     "rarity_percent": 0.2
   },
   {
