@@ -1,0 +1,392 @@
+[
+  {
+    "name": "space_cat",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/space_cat.tgs",
+    "webp_path": "models/fallout/space_cat.webp",
+    "custom_emoji_id": "5271677188784038145",
+    "model_id": "5271677188784038145",
+    "telegram_document_id": "5271677188784038145",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh5nLhsvtF819Nfd_J2xVJFuAAIBoQACecIoSeP0Yp9aXQdWHgQ"
+  },
+  {
+    "name": "vip_pass",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/fallout/vip_pass.tgs",
+    "webp_path": "models/fallout/vip_pass.webp",
+    "custom_emoji_id": "5213051413474610646",
+    "model_id": "5213051413474610646",
+    "telegram_document_id": "5213051413474610646",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh5Q63z_bfOc7z64SfhTB9v1AALWjQACpHpYSJyfE6Wf93Q4HgQ"
+  },
+  {
+    "name": "cat_pack",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/cat_pack.tgs",
+    "webp_path": "models/fallout/cat_pack.webp",
+    "custom_emoji_id": "5269360358870522546",
+    "model_id": "5269360358870522546",
+    "telegram_document_id": "5269360358870522546",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh7PHr3HhGZNk3VQXsKT38VyAAKymgACVIcgScurZIVz3QgnHgQ"
+  },
+  {
+    "name": "davy_jones",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/davy_jones.tgs",
+    "webp_path": "models/fallout/davy_jones.webp",
+    "custom_emoji_id": "5368376603631978439",
+    "model_id": "5368376603631978439",
+    "telegram_document_id": "5368376603631978439",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh5JdbHfuAo1H-c4GnvYJK78AALHhwACFE6ASrZ4Xj4KLZ0rHgQ"
+  },
+  {
+    "name": "travel_duck",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/travel_duck.tgs",
+    "webp_path": "models/fallout/travel_duck.webp",
+    "custom_emoji_id": "5377329162312779345",
+    "model_id": "5377329162312779345",
+    "telegram_document_id": "5377329162312779345",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh4y6lE6UvCKU1kBFYjsNrUXAAJRhgACYhygSuJR3XSrVxdCHgQ"
+  },
+  {
+    "name": "rodeo_king",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/rodeo_king.tgs",
+    "webp_path": "models/fallout/rodeo_king.webp",
+    "custom_emoji_id": "5467617638391778892",
+    "model_id": "5467617638391778892",
+    "telegram_document_id": "5467617638391778892",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh4mtVuF6tatsTSfTuMC1xEaAAJMjgACRuHgS1LgMoxxB-uWHgQ"
+  },
+  {
+    "name": "retro_wave",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/retro_wave.tgs",
+    "webp_path": "models/fallout/retro_wave.webp",
+    "custom_emoji_id": "5271748322032391410",
+    "model_id": "5271748322032391410",
+    "telegram_document_id": "5271748322032391410",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh4kJVKGSHIJPZGmmX0s_TDAAALylAACKwMpSW-UNaCZ3xkgHgQ"
+  },
+  {
+    "name": "wanderer",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/wanderer.tgs",
+    "webp_path": "models/fallout/wanderer.webp",
+    "custom_emoji_id": "5224354289928934240",
+    "model_id": "5224354289928934240",
+    "telegram_document_id": "5224354289928934240",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh7Tm48dTh-3P_AWrmRU1Dp5AAJgkwACjKKASAiOc01N6wFYHgQ"
+  },
+  {
+    "name": "paladin",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/paladin.tgs",
+    "webp_path": "models/fallout/paladin.webp",
+    "custom_emoji_id": "5235438754411352048",
+    "model_id": "5235438754411352048",
+    "telegram_document_id": "5235438754411352048",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh5fT8Ik5Kzs4lZhasSeW0XlAALwjwACzwOoSKvjbdnFDkiQHgQ"
+  },
+  {
+    "name": "fluffy_monster",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/fallout/fluffy_monster.tgs",
+    "webp_path": "models/fallout/fluffy_monster.webp",
+    "custom_emoji_id": "5238119539853529342",
+    "model_id": "5238119539853529342",
+    "telegram_document_id": "5238119539853529342",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh7VF28bcIkuqezfu3UiXWWvAAL-kAAC-ImxSAKgGAYEeqPWHgQ"
+  },
+  {
+    "name": "bloom_pack",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/bloom_pack.tgs",
+    "webp_path": "models/fallout/bloom_pack.webp",
+    "custom_emoji_id": "5242435681338298682",
+    "model_id": "5242435681338298682",
+    "telegram_document_id": "5242435681338298682",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh7nVOThtkkPM9pCaJ8r1YCcAAI6kQACet_ASBNyFXgZrfX-HgQ"
+  },
+  {
+    "name": "jolly_roger",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/jolly_roger.tgs",
+    "webp_path": "models/fallout/jolly_roger.webp",
+    "custom_emoji_id": "5267119661547295209",
+    "model_id": "5267119661547295209",
+    "telegram_document_id": "5267119661547295209",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnh67XHSjWkgCESXMSziHQVjUAALpkQACbZEYSXB1Q-zN0bkvHgQ"
+  },
+  {
+    "name": "plush_shark",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/fallout/plush_shark.tgs",
+    "webp_path": "models/fallout/plush_shark.webp",
+    "custom_emoji_id": "5415609290993995080",
+    "model_id": "5415609290993995080",
+    "telegram_document_id": "5415609290993995080",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniBnJU3c9b3aiIQHfCRQyJG1AAJIjQAC9RsoS0FZ9vLDZK6dHgQ"
+  },
+  {
+    "name": "net_worth",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/fallout/net_worth.tgs",
+    "webp_path": "models/fallout/net_worth.webp",
+    "custom_emoji_id": "5397932992310055757",
+    "model_id": "5397932992310055757",
+    "telegram_document_id": "5397932992310055757",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniCpDnoBRMaSyKq73NtrWV3pAAJNkwACdU_pSvY02IEHhg_vHgQ"
+  },
+  {
+    "name": "croc_sack",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/croc_sack.tgs",
+    "webp_path": "models/fallout/croc_sack.webp",
+    "custom_emoji_id": "5316603843780317522",
+    "model_id": "5316603843780317522",
+    "telegram_document_id": "5316603843780317522",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniDJgf8FL_ZZgRTdqTUJSfezAAJSkQACB1_ISem9SRB0pdEmHgQ"
+  },
+  {
+    "name": "pepe_unleashed",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/fallout/pepe_unleashed.tgs",
+    "webp_path": "models/fallout/pepe_unleashed.webp",
+    "custom_emoji_id": "5395615466611840936",
+    "model_id": "5395615466611840936",
+    "telegram_document_id": "5395615466611840936",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniAu7Dw2QhYYHmAu-Lbwp6nSAAKolwACrhPhSsHD4hCMa_uPHgQ"
+  },
+  {
+    "name": "aquarium",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/aquarium.tgs",
+    "webp_path": "models/fallout/aquarium.webp",
+    "custom_emoji_id": "5398039855391343917",
+    "model_id": "5398039855391343917",
+    "telegram_document_id": "5398039855391343917",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniCGz_Rarwgms8D080rx2MC9AAIthQACprDpSkmQLHsrHSIVHgQ"
+  },
+  {
+    "name": "bank_vault",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/fallout/bank_vault.tgs",
+    "webp_path": "models/fallout/bank_vault.webp",
+    "custom_emoji_id": "5224250957310757810",
+    "model_id": "5224250957310757810",
+    "telegram_document_id": "5224250957310757810",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniB--OCRMKBh0ECFJx5rA3EbAAKyiwACkUSASNXal-YoiNLHHgQ"
+  },
+  {
+    "name": "golden_dragon",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/golden_dragon.tgs",
+    "webp_path": "models/fallout/golden_dragon.webp",
+    "custom_emoji_id": "5253981081710926902",
+    "model_id": "5253981081710926902",
+    "telegram_document_id": "5253981081710926902",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniBPmbMbstI-86u5mIAdRGqoAAI2nAAC9ePpSAue0hSEQHowHgQ"
+  },
+  {
+    "name": "fire_show",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/fire_show.tgs",
+    "webp_path": "models/fallout/fire_show.webp",
+    "custom_emoji_id": "5267486580603394679",
+    "model_id": "5267486580603394679",
+    "telegram_document_id": "5267486580603394679",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniBjNAdhLXyVctCt1zN_e25GAAJ3mgACI98ZSeudA6Hc1OriHgQ"
+  },
+  {
+    "name": "laika_dog",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/laika_dog.tgs",
+    "webp_path": "models/fallout/laika_dog.webp",
+    "custom_emoji_id": "5267482302815967755",
+    "model_id": "5267482302815967755",
+    "telegram_document_id": "5267482302815967755",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniD-RQABpZE3roa7IHp6wXJHAgACC5oAAj_bGUmlKEQbb4mWgB4E"
+  },
+  {
+    "name": "turtle_shell",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/fallout/turtle_shell.tgs",
+    "webp_path": "models/fallout/turtle_shell.webp",
+    "custom_emoji_id": "5303371212750098821",
+    "model_id": "5303371212750098821",
+    "telegram_document_id": "5303371212750098821",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniHIlmFj7u5qhJZJdaJkdreeAAKFkQACBVyZSWt53EInC9q8HgQ"
+  },
+  {
+    "name": "goth_gir",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/goth_gir.tgs",
+    "webp_path": "models/fallout/goth_gir.webp",
+    "custom_emoji_id": "5312477230612387268",
+    "model_id": "5312477230612387268",
+    "telegram_document_id": "5312477230612387268",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniEJXTSYTWbgNCE9eVFNuxSRAALElQAC5bW5SdvftUwULPJzHgQ"
+  },
+  {
+    "name": "proton_pack",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/fallout/proton_pack.tgs",
+    "webp_path": "models/fallout/proton_pack.webp",
+    "custom_emoji_id": "5395720255223929058",
+    "model_id": "5395720255223929058",
+    "telegram_document_id": "5395720255223929058",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniGmTG0wwM7QZ_ZY2vMwD7DkAALimAAC_HLhSrVio-4zLtkYHgQ"
+  },
+  {
+    "name": "infernal_goat",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/fallout/infernal_goat.tgs",
+    "webp_path": "models/fallout/infernal_goat.webp",
+    "custom_emoji_id": "5269397171035213622",
+    "model_id": "5269397171035213622",
+    "telegram_document_id": "5269397171035213622",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniGIfFmAY6oB3BtPrHL-xPSUAAI2jwACz6ggSZtvSkPGG7wgHgQ"
+  },
+  {
+    "name": "moon_power",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/moon_power.tgs",
+    "webp_path": "models/fallout/moon_power.webp",
+    "custom_emoji_id": "5442798783324785749",
+    "model_id": "5442798783324785749",
+    "telegram_document_id": "5442798783324785749",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniEnCO-FU9P2tJZBb-OhdPmcAAJVjAACqLSIS8fwY4eLV_NfHgQ"
+  },
+  {
+    "name": "movie_night",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/movie_night.tgs",
+    "webp_path": "models/fallout/movie_night.webp",
+    "custom_emoji_id": "5260615032361751955",
+    "model_id": "5260615032361751955",
+    "telegram_document_id": "5260615032361751955",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniG4Np1H6xSzGkkFGsopjet4AAKTlQACgHUBSYwg1ek2iAc8HgQ"
+  },
+  {
+    "name": "street_art",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/street_art.tgs",
+    "webp_path": "models/fallout/street_art.webp",
+    "custom_emoji_id": "5210978258530638623",
+    "model_id": "5210978258530638623",
+    "telegram_document_id": "5210978258530638623",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniGKjL0958zsPxOs82vrdC_oAAIfmwACHh1RSKaMVR9ZEUWaHgQ"
+  },
+  {
+    "name": "lady_arcana",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/lady_arcana.tgs",
+    "webp_path": "models/fallout/lady_arcana.webp",
+    "custom_emoji_id": "5269351459698286438",
+    "model_id": "5269351459698286438",
+    "telegram_document_id": "5269351459698286438",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniE_f0I5awVJIw-Opav5HN2vAAJmnwACPH8gSbQB-jgTIZm8HgQ"
+  },
+  {
+    "name": "road_rebel",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/fallout/road_rebel.tgs",
+    "webp_path": "models/fallout/road_rebel.webp",
+    "custom_emoji_id": "5398116086765882579",
+    "model_id": "5398116086765882579",
+    "telegram_document_id": "5398116086765882579",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniKHxFOeycdLrW7a0dS-cKzzAALTjAAC-_XpSi1mM3flPdoSHgQ"
+  },
+  {
+    "name": "void_beast",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/fallout/void_beast.tgs",
+    "webp_path": "models/fallout/void_beast.webp",
+    "custom_emoji_id": "5415807435015228609",
+    "model_id": "5415807435015228609",
+    "telegram_document_id": "5415807435015228609",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniKi0aQ9pe9JwkAmHF7TJWYfAALBjAACK9AoS9fgauv6FsriHgQ"
+  },
+  {
+    "name": "angel_wings",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/angel_wings.tgs",
+    "webp_path": "models/fallout/angel_wings.webp",
+    "custom_emoji_id": "5422368169358563358",
+    "model_id": "5422368169358563358",
+    "telegram_document_id": "5422368169358563358",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniIxlN6JOmPETUFnu4aVYyzQAAIemAACHx9AS_DIo-U8M3usHgQ"
+  },
+  {
+    "name": "grand_slam",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/grand_slam.tgs",
+    "webp_path": "models/fallout/grand_slam.webp",
+    "custom_emoji_id": "5204087374346225705",
+    "model_id": "5204087374346225705",
+    "telegram_document_id": "5204087374346225705",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniLXLyNm2OqgDOHVFK2ZVniRAAIpiAAC5aE4SLjUdUn2G9WKHgQ"
+  },
+  {
+    "name": "master_angler",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/master_angler.tgs",
+    "webp_path": "models/fallout/master_angler.webp",
+    "custom_emoji_id": "5258057052919468996",
+    "model_id": "5258057052919468996",
+    "telegram_document_id": "5258057052919468996",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniJG23WhhJcYtBPm-tvwt_AhAALEkwACCF_4SPgM2ISJxignHgQ"
+  },
+  {
+    "name": "fashionista",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/fashionista.tgs",
+    "webp_path": "models/fallout/fashionista.webp",
+    "custom_emoji_id": "5323449265735898241",
+    "model_id": "5323449265735898241",
+    "telegram_document_id": "5323449265735898241",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniRjmZVH1WAm7but5Skbp9wyAAKBlAAC57DgSf_wd_ssvsxeHgQ"
+  },
+  {
+    "name": "fallout",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/fallout.tgs",
+    "webp_path": "models/fallout/fallout.webp",
+    "custom_emoji_id": "5395773938020160017",
+    "model_id": "5395773938020160017",
+    "telegram_document_id": "5395773938020160017",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniSH-zIyugaCUlfb_G8Y850aAAIRkgACz6PhSlwbs08SSnnFHgQ"
+  },
+  {
+    "name": "burger_bag",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/fallout/burger_bag.tgs",
+    "webp_path": "models/fallout/burger_bag.webp",
+    "custom_emoji_id": "5397826537250654636",
+    "model_id": "5397826537250654636",
+    "telegram_document_id": "5397826537250654636",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniTFsZus_4h_xWqrFW2R8KUKAAKsiQACo-7oSu5d2ZapWmGmHgQ"
+  },
+  {
+    "name": "fast_courier",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/fallout/fast_courier.tgs",
+    "webp_path": "models/fallout/fast_courier.webp",
+    "custom_emoji_id": "5222017630151413854",
+    "model_id": "5222017630151413854",
+    "telegram_document_id": "5222017630151413854",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniQTsqS4ytCtPQbhkgqr6RivAAJekAACXlV4SNrj425Db2b3HgQ"
+  },
+  {
+    "name": "battle_royale",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/fallout/battle_royale.tgs",
+    "webp_path": "models/fallout/battle_royale.webp",
+    "custom_emoji_id": "5238180369475344015",
+    "model_id": "5238180369475344015",
+    "telegram_document_id": "5238180369475344015",
+    "telegram_file_id": "BQACAgIAAxUAAWsjniSX6dTVYZs0Wd9vuwkJur6RAAKPlgACS8GxSO8DdFJFQFCNHgQ"
+  }
+]
