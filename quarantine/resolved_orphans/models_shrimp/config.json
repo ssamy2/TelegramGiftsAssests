@@ -1,0 +1,82 @@
+[
+  {
+    "name": "chicken",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/shrimp/chicken.tgs",
+    "webp_path": "models/shrimp/chicken.webp",
+    "custom_emoji_id": "5271869268311441063",
+    "model_id": "5271869268311441063",
+    "telegram_document_id": "5271869268311441063",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjSflWo0UAM_7CI8ImxkYzUPAAKnfgACK3EpSQ_DE1jYrDtRHgQ"
+  },
+  {
+    "name": "bacon",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/shrimp/bacon.tgs",
+    "webp_path": "models/shrimp/bacon.webp",
+    "custom_emoji_id": "5274004657331534091",
+    "model_id": "5274004657331534091",
+    "telegram_document_id": "5274004657331534091",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjQ2x8ZKgym2gzUqY44dJdMxAAILeQACSwcxSQh01yvynVM9HgQ"
+  },
+  {
+    "name": "ratatouille",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/shrimp/ratatouille.tgs",
+    "webp_path": "models/shrimp/ratatouille.webp",
+    "custom_emoji_id": "5273870061646413122",
+    "model_id": "5273870061646413122",
+    "telegram_document_id": "5273870061646413122",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjRli-Sj1IboAwNcLS5v6vziAAJCfQAC4YwwSUGRPb4SCwnTHgQ"
+  },
+  {
+    "name": "homemade",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/shrimp/homemade.tgs",
+    "webp_path": "models/shrimp/homemade.webp",
+    "custom_emoji_id": "5273928928468171969",
+    "model_id": "5273928928468171969",
+    "telegram_document_id": "5273928928468171969",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjTEWyyJiq77jZCfhkfYHFhlAALBfAACa8IwSV3lD4Dl-7w2HgQ"
+  },
+  {
+    "name": "octopus",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/shrimp/octopus.tgs",
+    "webp_path": "models/shrimp/octopus.webp",
+    "custom_emoji_id": "5317042763668162365",
+    "model_id": "5317042763668162365",
+    "telegram_document_id": "5317042763668162365",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjTsf0btRJKbJnIBK3zMc93pAAI9hwACOe7JSUNot0VeO9kvHgQ"
+  },
+  {
+    "name": "topokki",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/shrimp/topokki.tgs",
+    "webp_path": "models/shrimp/topokki.webp",
+    "custom_emoji_id": "5341288309320611945",
+    "model_id": "5341288309320611945",
+    "telegram_document_id": "5341288309320611945",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjSI6GVOpnumNqACb7nLeNMXAAJpeAACaxEgSl6bsbUP0xCIHgQ"
+  },
+  {
+    "name": "bitcoins",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/shrimp/bitcoins.tgs",
+    "webp_path": "models/shrimp/bitcoins.webp",
+    "custom_emoji_id": "5372794943863555198",
+    "model_id": "5372794943863555198",
+    "telegram_document_id": "5372794943863555198",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjQ3oSTebk6mx9ej2hGb7FasAAJ-hAACiQABkEolxVwLVzeaZh4E"
+  },
+  {
+    "name": "diamonds",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/shrimp/diamonds.tgs",
+    "webp_path": "models/shrimp/diamonds.webp",
+    "custom_emoji_id": "5364076675648749405",
+    "model_id": "5364076675648749405",
+    "telegram_document_id": "5364076675648749405",
+    "telegram_file_id": "BQACAgIAAxUAAWsjkjQMdFcObRaDhgOb91R8K8cVAAJdfwACUQdxStUrZJnnkCFaHgQ"
+  }
+]
