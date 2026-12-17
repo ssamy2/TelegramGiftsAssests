@@ -1,5 +1,9 @@
 [
   {
+    "name": "Black",
+    "rarity_percent": 2.0
+  },
+  {
     "name": "Electric Purple",
     "rarity_percent": 2.0
   },
@@ -32,12 +36,24 @@
     "rarity_percent": 1.0
   },
   {
+    "name": "Pacific Cyan",
+    "rarity_percent": 1.5
+  },
+  {
+    "name": "Pacific Green",
+    "rarity_percent": 1.0
+  },
+  {
     "name": "Emerald",
     "rarity_percent": 2.0
   },
   {
-    "name": "Lemongrass",
+    "name": "Malachite",
     "rarity_percent": 2.0
+  },
+  {
+    "name": "Shamrock Green",
+    "rarity_percent": 1.0
   },
   {
     "name": "Light Olive",
@@ -48,8 +64,24 @@
     "rarity_percent": 2.0
   },
   {
+    "name": "Amber",
+    "rarity_percent": 1.5
+  },
+  {
+    "name": "Carrot Juice",
+    "rarity_percent": 2.0
+  },
+  {
     "name": "Persimmon",
     "rarity_percent": 1.5
+  },
+  {
+    "name": "Strawberry",
+    "rarity_percent": 2.0
+  },
+  {
+    "name": "Raspberry",
+    "rarity_percent": 1.0
   },
   {
     "name": "Mystic Pearl",
@@ -64,11 +96,23 @@
     "rarity_percent": 1.0
   },
   {
+    "name": "Moonstone",
+    "rarity_percent": 1.5
+  },
+  {
     "name": "Pine Green",
     "rarity_percent": 2.0
   },
   {
+    "name": "Khaki Green",
+    "rarity_percent": 2.0
+  },
+  {
     "name": "Desert Sand",
+    "rarity_percent": 1.5
+  },
+  {
+    "name": "Cappuccino",
     "rarity_percent": 1.5
   },
   {
@@ -88,6 +132,10 @@
     "rarity_percent": 1.0
   },
   {
+    "name": "Steel Grey",
+    "rarity_percent": 2.0
+  },
+  {
     "name": "Burgundy",
     "rarity_percent": 1.5
   },
@@ -100,6 +148,26 @@
     "rarity_percent": 1.5
   },
   {
+    "name": "Onyx Black",
+    "rarity_percent": 2.0
+  },
+  {
+    "name": "Battleship Grey",
+    "rarity_percent": 2.0
+  },
+  {
+    "name": "Purple",
+    "rarity_percent": 1.0
+  },
+  {
+    "name": "Grape",
+    "rarity_percent": 2.0
+  },
+  {
+    "name": "Cobalt Blue",
+    "rarity_percent": 1.5
+  },
+  {
     "name": "French Blue",
     "rarity_percent": 2.0
   },
@@ -109,6 +177,10 @@
   },
   {
     "name": "Jade Green",
+    "rarity_percent": 2.0
+  },
+  {
+    "name": "Copper",
     "rarity_percent": 2.0
   }
 ]
