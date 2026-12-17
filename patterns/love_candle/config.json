@@ -188,10 +188,6 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Corn",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Bunny Ears",
     "rarity_percent": 0.4
   },
@@ -428,6 +424,10 @@
     "rarity_percent": 0.6
   },
   {
+    "name": "Chili Pepper",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Cobra",
     "rarity_percent": 0.2
   },
@@ -518,6 +518,10 @@
   {
     "name": "Gear",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Illuminati",
+    "rarity_percent": 0.2
   },
   {
     "name": "Eagle",
