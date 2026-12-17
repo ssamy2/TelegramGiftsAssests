@@ -144,6 +144,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Watermelon",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Piñata",
     "rarity_percent": 0.2
   },
@@ -160,8 +164,16 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Handset",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Ghost",
     "rarity_percent": 2.0
+  },
+  {
+    "name": "Cat Mask",
+    "rarity_percent": 0.2
   },
   {
     "name": "Flower Tulip",
@@ -169,6 +181,10 @@
   },
   {
     "name": "Avocado",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Jellyfish",
     "rarity_percent": 0.2
   },
   {
@@ -192,6 +208,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Shark Knife",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Dolphin",
     "rarity_percent": 0.2
   },
@@ -201,6 +221,10 @@
   },
   {
     "name": "Shooting Star",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Birthday Cake",
     "rarity_percent": 0.2
   },
   {
@@ -240,6 +264,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Sharp Sword",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Cicada",
     "rarity_percent": 0.2
   },
@@ -257,10 +285,6 @@
   },
   {
     "name": "Rook",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Police Badge",
     "rarity_percent": 0.2
   },
   {
@@ -288,7 +312,15 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Grenade",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Book",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Sword",
     "rarity_percent": 0.2
   },
   {
@@ -360,6 +392,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Alarm",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Love Letter",
     "rarity_percent": 0.2
   },
@@ -380,15 +416,15 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Turkey",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Coin",
     "rarity_percent": 0.2
   },
   {
     "name": "Clover",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Shield",
     "rarity_percent": 0.2
   },
   {
@@ -409,10 +445,6 @@
   },
   {
     "name": "Sun",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Inguz Rune",
     "rarity_percent": 0.2
   },
   {
@@ -460,10 +492,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Firebird",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Kitsune",
     "rarity_percent": 0.2
   },
@@ -472,11 +500,19 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Pegasus",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Spirit Impala",
     "rarity_percent": 0.2
   },
   {
     "name": "Oxen of Fire",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Ram of Amun",
     "rarity_percent": 0.2
   }
 ]
