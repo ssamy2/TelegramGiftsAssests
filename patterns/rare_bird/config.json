@@ -148,6 +148,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Pith Helmet",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Hard Hat",
     "rarity_percent": 0.5
   },
@@ -202,6 +206,10 @@
   {
     "name": "Pear",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "The Eye",
+    "rarity_percent": 0.2
   },
   {
     "name": "Scarab",
@@ -294,6 +302,10 @@
   {
     "name": "Sea Horse",
     "rarity_percent": 0.7
+  },
+  {
+    "name": "Feather",
+    "rarity_percent": 0.2
   },
   {
     "name": "Seahorse",
@@ -717,6 +729,10 @@
   },
   {
     "name": "Celtic Wolf",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Flower Cross",
     "rarity_percent": 0.2
   },
   {
