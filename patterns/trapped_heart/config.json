@@ -176,10 +176,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Heart Balloon",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Loveberry",
     "rarity_percent": 0.2
   },
@@ -266,6 +262,10 @@
   {
     "name": "Candy",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Lovely Kiss",
+    "rarity_percent": 0.2
   },
   {
     "name": "Magic Wand",
@@ -468,10 +468,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Bubble Tea",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Shooting Star",
     "rarity_percent": 0.4
   },
@@ -489,10 +485,6 @@
   },
   {
     "name": "Guitar",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Brain",
     "rarity_percent": 0.2
   },
   {
@@ -656,10 +648,6 @@
     "rarity_percent": 1.2
   },
   {
-    "name": "Scissors",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Eagle",
     "rarity_percent": 0.2
   },
@@ -692,12 +680,12 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Sparks",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Lily",
     "rarity_percent": 0.6
+  },
+  {
+    "name": "Fehu Rune",
+    "rarity_percent": 0.2
   },
   {
     "name": "PC Mouse",
@@ -713,6 +701,10 @@
   },
   {
     "name": "Ball",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Diamonds",
     "rarity_percent": 0.2
   },
   {
@@ -752,6 +744,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Twin Peaks",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Ring",
     "rarity_percent": 0.6
   },
@@ -781,10 +777,6 @@
   },
   {
     "name": "Money Bag",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Maple",
     "rarity_percent": 0.2
   },
   {
@@ -885,6 +877,10 @@
   },
   {
     "name": "Bull of Heaven",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Arabian Horse",
     "rarity_percent": 0.2
   },
   {
