@@ -128,6 +128,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Top Hat",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Axe",
     "rarity_percent": 0.2
   },
@@ -156,10 +160,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Oak Leaf",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Ghost",
     "rarity_percent": 1.6
   },
@@ -172,11 +172,19 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Bee",
+    "name": "Jellyfish",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Sea Jelly",
     "rarity_percent": 0.2
   },
   {
     "name": "Hand of God",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Bottlenose",
     "rarity_percent": 0.2
   },
   {
@@ -225,10 +233,6 @@
   },
   {
     "name": "Ladybug",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Cobra",
     "rarity_percent": 0.2
   },
   {
@@ -296,6 +300,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "PC Mouse",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Mushroom",
     "rarity_percent": 0.2
   },
@@ -325,6 +333,10 @@
   },
   {
     "name": "Viking",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Shield",
     "rarity_percent": 0.2
   },
   {
@@ -364,6 +376,10 @@
     "rarity_percent": 1.6
   },
   {
+    "name": "Celtic Wolf",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Inca Sun",
     "rarity_percent": 0.2
   },
@@ -397,6 +413,10 @@
   },
   {
     "name": "Mountain Lion",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Arabian Horse",
     "rarity_percent": 0.2
   },
   {
