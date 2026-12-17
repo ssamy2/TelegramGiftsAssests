@@ -8,10 +8,6 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Skull",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Candy",
     "rarity_percent": 0.2
   },
@@ -108,6 +104,10 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Pear",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "The Eye",
     "rarity_percent": 1.0
   },
@@ -156,7 +156,15 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Oak Leaf",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Ghost",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Flower",
     "rarity_percent": 0.2
   },
   {
@@ -216,8 +224,16 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Tooth",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Piggy Bank",
     "rarity_percent": 1.0
+  },
+  {
+    "name": "Birthday Cake",
+    "rarity_percent": 0.2
   },
   {
     "name": "Plum",
@@ -244,10 +260,6 @@
     "rarity_percent": 0.5
   },
   {
-    "name": "Carrot",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "High Heels",
     "rarity_percent": 0.8
   },
@@ -272,15 +284,15 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Plume",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Ladybug",
     "rarity_percent": 0.2
   },
   {
     "name": "Cupcake",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Chili Pepper",
     "rarity_percent": 0.2
   },
   {
@@ -314,10 +326,6 @@
   {
     "name": "Royal Crown",
     "rarity_percent": 0.8
-  },
-  {
-    "name": "Spider Web",
-    "rarity_percent": 0.2
   },
   {
     "name": "Knight",
@@ -388,6 +396,10 @@
     "rarity_percent": 1.0
   },
   {
+    "name": "Monstera",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Unicorn Head",
     "rarity_percent": 1.0
   },
@@ -448,15 +460,15 @@
     "rarity_percent": 1.0
   },
   {
-    "name": "Pomegranate",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Genie Lamp",
     "rarity_percent": 0.8
   },
   {
     "name": "Sunflower",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Alarm",
     "rarity_percent": 0.2
   },
   {
@@ -490,10 +502,6 @@
   {
     "name": "Diamond",
     "rarity_percent": 0.8
-  },
-  {
-    "name": "Love Lock",
-    "rarity_percent": 0.2
   },
   {
     "name": "Viking",
@@ -546,6 +554,10 @@
   {
     "name": "Inguz Rune",
     "rarity_percent": 1.0
+  },
+  {
+    "name": "Wasp",
+    "rarity_percent": 0.2
   },
   {
     "name": "Fire",
