@@ -1,8 +1,8 @@
 {
   "backdrops": {
-    "Satin Gold": 7.65,
+    "Satin Gold": 7.59,
     "Feldgrau": 7.68,
-    "Platinum": 7.68,
+    "Platinum": 7.64,
     "Roman Silver": 7.77,
     "Battleship Grey": 7.67,
     "Navy Blue": 4.47,
@@ -13,8 +13,8 @@
     "Gunmetal": 7.75,
     "Amber": 3.78,
     "Black": 5334.6,
-    "Pure Gold": 7.68,
-    "Steel Grey": 7.61,
+    "Steel Grey": 7.67,
+    "Pure Gold": 7.69,
     "Old Gold": 4.2
   },
   "symbols": {
@@ -29,7 +29,7 @@
     "Trickster Fox": 3450.0,
     "Telescope": 4700.0,
     "Banner": 6122.45,
-    "Lion Head": 1650.0,
+    "Lion Head": 1630.0,
     "Magic Wand": 1666.0,
     "Thunderbird": 1800.0,
     "Holy Grail": 4500.0,
@@ -56,21 +56,21 @@
     "Crescent": 2990.0,
     "Okami Wolf": 2180.0,
     "Novus Ordo": 4200.0,
-    "Fenrir": 2058.0,
     "Dagger": 2400.0,
+    "Fenrir": 2058.0,
     "Phoenix": 2450.0,
     "Lightning": 1555.0,
     "Egg": 2662.0,
     "Sakura Flower": 2888.0,
-    "Champagne": 1650.0,
+    "Champagne": 1640.0,
     "Nordic Wolf": 2169.0,
     "Musical Note": 1640.0,
     "Twin Koi": 1700.0
   },
   "models": {
-    "Bronze": 1938.0,
     "Silver": 2288.88,
+    "Bronze": 1938.0,
     "Gold": 7752.0
   },
-  "last_updated": 1797524967
+  "last_updated": 1797527576
 }
