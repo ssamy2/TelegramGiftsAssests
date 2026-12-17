@@ -1,0 +1,72 @@
+[
+  {
+    "name": "verdania",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/spotty_leo/verdania.tgs",
+    "webp_path": "models/spotty_leo/verdania.webp",
+    "custom_emoji_id": "5418061902003596124",
+    "model_id": "5418061902003596124",
+    "telegram_document_id": "5418061902003596124",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLCY_pUUNkyqLRqxSlo0HEOfAAJcawACmNIwS4FZ305OmEaBHgQ"
+  },
+  {
+    "name": "savanna",
+    "rarity_percent": 0.7,
+    "tgs_path": "models/spotty_leo/savanna.tgs",
+    "webp_path": "models/spotty_leo/savanna.webp",
+    "custom_emoji_id": "5253847795990815795",
+    "model_id": "5253847795990815795",
+    "telegram_document_id": "5253847795990815795",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLCzrHZsak3JlBP0qG6FqikkAAIzZAACvGrpSAKXYdnqShMOHgQ"
+  },
+  {
+    "name": "floraven",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/spotty_leo/floraven.tgs",
+    "webp_path": "models/spotty_leo/floraven.webp",
+    "custom_emoji_id": "5289621360283248285",
+    "model_id": "5289621360283248285",
+    "telegram_document_id": "5289621360283248285",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLAX04OcBDtAKYQr5ZXi54thAAKdZgACmoJoSWV06uSsv92vHgQ"
+  },
+  {
+    "name": "indigo",
+    "rarity_percent": 1.3,
+    "tgs_path": "models/spotty_leo/indigo.tgs",
+    "webp_path": "models/spotty_leo/indigo.webp",
+    "custom_emoji_id": "5289615115400799625",
+    "model_id": "5289615115400799625",
+    "telegram_document_id": "5289615115400799625",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLD4orSoy0erwbfswyxXWfbKAAKJZQAC7HxoSdq4lZrvj27LHgQ"
+  },
+  {
+    "name": "gerbera",
+    "rarity_percent": 1.1,
+    "tgs_path": "models/spotty_leo/gerbera.tgs",
+    "webp_path": "models/spotty_leo/gerbera.webp",
+    "custom_emoji_id": "5289918945682288004",
+    "model_id": "5289918945682288004",
+    "telegram_document_id": "5289918945682288004",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLBKUTW1VO0SW3N1ip_Udr2ZAAKEbQACQZFpSU4E8wMc3IY0HgQ"
+  },
+  {
+    "name": "hollyhock",
+    "rarity_percent": 1.2,
+    "tgs_path": "models/spotty_leo/hollyhock.tgs",
+    "webp_path": "models/spotty_leo/hollyhock.webp",
+    "custom_emoji_id": "5305554731173698604",
+    "model_id": "5305554731173698604",
+    "telegram_document_id": "5305554731173698604",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLDOkqXQLWpwOTBqjswyw9TtAAIsXAAC6x2hSVXvVUY2JOQzHgQ"
+  },
+  {
+    "name": "cosmea",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/spotty_leo/cosmea.tgs",
+    "webp_path": "models/spotty_leo/cosmea.webp",
+    "custom_emoji_id": "5303370276447220274",
+    "model_id": "5303370276447220274",
+    "telegram_document_id": "5303370276447220274",
+    "telegram_file_id": "BQACAgIAAxUAAWsjuLBmWJreMZsrqy1p0oSdZk9gAAIycgACK1uZSfwPP_wbmAP3HgQ"
+  }
+]
