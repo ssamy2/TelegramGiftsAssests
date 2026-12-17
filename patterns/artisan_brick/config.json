@@ -4,6 +4,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Sushi Rolls",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Ramen",
     "rarity_percent": 0.4
   },
@@ -52,7 +56,11 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Bearskin",
+    "name": "Fireman Hat",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Steampunk Hat",
     "rarity_percent": 0.4
   },
   {
@@ -80,6 +88,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Wizard Hat",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "War Bonnet",
     "rarity_percent": 0.4
   },
@@ -98,10 +110,6 @@
   {
     "name": "Elf Hat",
     "rarity_percent": 0.7
-  },
-  {
-    "name": "Bicorne",
-    "rarity_percent": 0.4
   },
   {
     "name": "Nemes",
@@ -150,6 +158,10 @@
   {
     "name": "Corn",
     "rarity_percent": 0.7
+  },
+  {
+    "name": "Axe",
+    "rarity_percent": 0.2
   },
   {
     "name": "Pickaxe",
@@ -288,6 +300,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Carrot",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Seahorse",
     "rarity_percent": 0.7
   },
@@ -317,6 +333,10 @@
   },
   {
     "name": "Cobra",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Turtle",
     "rarity_percent": 0.4
   },
   {
@@ -354,6 +374,10 @@
   {
     "name": "Book",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Sword",
+    "rarity_percent": 0.4
   },
   {
     "name": "Narcissus",
@@ -417,6 +441,10 @@
   },
   {
     "name": "Mushroom",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Cactus",
     "rarity_percent": 0.2
   },
   {
@@ -580,6 +608,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Morgenstern",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Khinkali",
     "rarity_percent": 0.7
   },
@@ -632,6 +664,10 @@
     "rarity_percent": 0.7
   },
   {
+    "name": "Sleepy Unicorn",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Sea Dragon",
     "rarity_percent": 0.7
   },
@@ -646,10 +682,6 @@
   {
     "name": "Bastet",
     "rarity_percent": 0.7
-  },
-  {
-    "name": "Flower Cross",
-    "rarity_percent": 0.2
   },
   {
     "name": "Mountain Goat",
@@ -676,10 +708,6 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Pegasus",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Mayan Moth",
     "rarity_percent": 0.4
   },
@@ -690,5 +718,9 @@
   {
     "name": "Totem Bear",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Alkonost",
+    "rarity_percent": 0.4
   }
 ]
