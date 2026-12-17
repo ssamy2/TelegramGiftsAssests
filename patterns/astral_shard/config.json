@@ -36,19 +36,11 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Bunny Ears",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Top Hat",
     "rarity_percent": 0.8
   },
   {
     "name": "Axe",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Pickaxe",
     "rarity_percent": 0.2
   },
   {
@@ -73,10 +65,6 @@
   },
   {
     "name": "Garden Pot",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Piñata",
     "rarity_percent": 0.2
   },
   {
@@ -132,7 +120,19 @@
     "rarity_percent": 0.2
   },
   {
+    "name": "Flower Tulip",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Jellyfish",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Sea Jelly",
+    "rarity_percent": 0.2
+  },
+  {
+    "name": "Chili",
     "rarity_percent": 0.2
   },
   {
@@ -160,6 +160,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Cheese",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Shark Knife",
     "rarity_percent": 0.2
   },
@@ -184,16 +188,16 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Melon",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Pineapple",
     "rarity_percent": 0.2
   },
   {
     "name": "Flipper",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Ink Pen",
+    "rarity_percent": 0.8
   },
   {
     "name": "Vortex",
@@ -208,12 +212,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Polar Bear",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Hippo",
     "rarity_percent": 0.2
   },
   {
     "name": "Cicada",
     "rarity_percent": 0.8
+  },
+  {
+    "name": "Pizza Slice",
+    "rarity_percent": 0.2
   },
   {
     "name": "Fish Skeleton",
@@ -224,12 +236,16 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Rook",
+    "name": "Cobra",
     "rarity_percent": 0.8
   },
   {
-    "name": "Grape",
+    "name": "Turtle",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Rook",
+    "rarity_percent": 0.8
   },
   {
     "name": "Glasses",
@@ -328,15 +344,19 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Unicorn Head",
+    "rarity_percent": 1.0
+  },
+  {
     "name": "Gold",
     "rarity_percent": 0.5
   },
   {
-    "name": "Hammerhead",
+    "name": "Clubs",
     "rarity_percent": 0.2
   },
   {
-    "name": "Clubs",
+    "name": "Jumbo Pencil",
     "rarity_percent": 0.2
   },
   {
@@ -344,12 +364,12 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Rain Drop",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Cash",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Hedgehog",
+    "rarity_percent": 0.2
   },
   {
     "name": "Anchor",
@@ -368,7 +388,7 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Beetle",
+    "name": "Ball",
     "rarity_percent": 0.2
   },
   {
@@ -376,8 +396,16 @@
     "rarity_percent": 0.8
   },
   {
+    "name": "Pomegranate",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Genie Lamp",
     "rarity_percent": 0.8
+  },
+  {
+    "name": "Bandage",
+    "rarity_percent": 0.2
   },
   {
     "name": "Champagne",
@@ -406,6 +434,10 @@
   {
     "name": "Diamond",
     "rarity_percent": 1.0
+  },
+  {
+    "name": "Turkey",
+    "rarity_percent": 0.2
   },
   {
     "name": "Coconut",
@@ -442,6 +474,10 @@
   {
     "name": "Owl",
     "rarity_percent": 1.0
+  },
+  {
+    "name": "Sun",
+    "rarity_percent": 0.2
   },
   {
     "name": "Inguz Rune",
@@ -540,6 +576,10 @@
     "rarity_percent": 0.8
   },
   {
+    "name": "Sumerian Bird",
+    "rarity_percent": 1.0
+  },
+  {
     "name": "Pegasus",
     "rarity_percent": 0.8
   },
@@ -570,6 +610,10 @@
   {
     "name": "Rhino Warrior",
     "rarity_percent": 0.8
+  },
+  {
+    "name": "Sun Mountain",
+    "rarity_percent": 0.5
   },
   {
     "name": "Totem Bear",
