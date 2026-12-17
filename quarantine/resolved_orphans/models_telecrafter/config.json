@@ -1,0 +1,152 @@
+[
+  {
+    "name": "grandmaster",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/telecrafter/grandmaster.tgs",
+    "webp_path": "models/telecrafter/grandmaster.webp",
+    "custom_emoji_id": "5462958543768422457",
+    "model_id": "5462958543768422457",
+    "telegram_document_id": "5462958543768422457",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0-X2wZCKXikp6QaLG3XSsy8AAI5iAAC2lPQS2Odkg_hB1xaHgQ"
+  },
+  {
+    "name": "great_athlete",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/great_athlete.tgs",
+    "webp_path": "models/telecrafter/great_athlete.webp",
+    "custom_emoji_id": "5463364267854039889",
+    "model_id": "5463364267854039889",
+    "telegram_document_id": "5463364267854039889",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0-LL5CmUbR4-uoIXkYDLuN3AAJRiwAC28TRS25TXc-iDLbUHgQ"
+  },
+  {
+    "name": "sharpshooter",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/sharpshooter.tgs",
+    "webp_path": "models/telecrafter/sharpshooter.webp",
+    "custom_emoji_id": "5462879885737361217",
+    "model_id": "5462879885737361217",
+    "telegram_document_id": "5462879885737361217",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0-5sVTNnTdJ-xkn-u3zjvM_AAJBfwACUAzQS5jeczx_oi5dHgQ"
+  },
+  {
+    "name": "master_gamer",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/telecrafter/master_gamer.tgs",
+    "webp_path": "models/telecrafter/master_gamer.webp",
+    "custom_emoji_id": "5463218157361597037",
+    "model_id": "5463218157361597037",
+    "telegram_document_id": "5463218157361597037",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0-kcMOkxjeqnn19fC1xOCaaAAJtigAC-D_RS2cefgtSm-18HgQ"
+  },
+  {
+    "name": "the_founder",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/telecrafter/the_founder.tgs",
+    "webp_path": "models/telecrafter/the_founder.webp",
+    "custom_emoji_id": "5204028206876757785",
+    "model_id": "5204028206876757785",
+    "telegram_document_id": "5204028206876757785",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc09h_V3WJt6k2SfJ__1vTl6CAAIZjwACFWw4SMCIsvOJNNBBHgQ"
+  },
+  {
+    "name": "radiant_order",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/radiant_order.tgs",
+    "webp_path": "models/telecrafter/radiant_order.webp",
+    "custom_emoji_id": "5474355475711562313",
+    "model_id": "5474355475711562313",
+    "telegram_document_id": "5474355475711562313",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc08VhVvssB6TchFj3JZBkyvyAAJJkgACTdH4S7aIrJDLS14LHgQ"
+  },
+  {
+    "name": "veteran",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/veteran.tgs",
+    "webp_path": "models/telecrafter/veteran.webp",
+    "custom_emoji_id": "5474570176831716109",
+    "model_id": "5474570176831716109",
+    "telegram_document_id": "5474570176831716109",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0_77GmIL59K-FaQuSNdDTHLAAINewACkpT5S7HrDW1eGsmMHgQ"
+  },
+  {
+    "name": "illuminatus",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/telecrafter/illuminatus.tgs",
+    "webp_path": "models/telecrafter/illuminatus.webp",
+    "custom_emoji_id": "5190579796689586091",
+    "model_id": "5190579796689586091",
+    "telegram_document_id": "5190579796689586091",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc08H4o1Tl_CnvIgsHAem18YtAAKrhwAC06QISJ83fvn8QVGsHgQ"
+  },
+  {
+    "name": "crystal_trophy",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/crystal_trophy.tgs",
+    "webp_path": "models/telecrafter/crystal_trophy.webp",
+    "custom_emoji_id": "5201920133848665059",
+    "model_id": "5201920133848665059",
+    "telegram_document_id": "5201920133848665059",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0-Vlxcn0ok22iZ7i7h6VVJaAALjiwACze4wSPQ2DzsoXn6MHgQ"
+  },
+  {
+    "name": "king_troll",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/telecrafter/king_troll.tgs",
+    "webp_path": "models/telecrafter/king_troll.webp",
+    "custom_emoji_id": "5201992138975382009",
+    "model_id": "5201992138975382009",
+    "telegram_document_id": "5201992138975382009",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc08-EIVgy-JLhmy9PoWVNqbRAAL5iQACSjAxSAPAoUL-A0g0HgQ"
+  },
+  {
+    "name": "clown",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/telecrafter/clown.tgs",
+    "webp_path": "models/telecrafter/clown.webp",
+    "custom_emoji_id": "5208495269217339795",
+    "model_id": "5208495269217339795",
+    "telegram_document_id": "5208495269217339795",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc0_UiJywtwQy3Hl4y9v5SXivAAKTiQAC2kpISNgw2TnSkkomHgQ"
+  },
+  {
+    "name": "silver",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/telecrafter/silver.tgs",
+    "webp_path": "models/telecrafter/silver.webp",
+    "custom_emoji_id": "5210817072702980909",
+    "model_id": "5210817072702980909",
+    "telegram_document_id": "5210817072702980909",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc09islEQPUh_bTkxKGOfA3wMAAItgwAChYpQSO8Y_R9xuVczHgQ"
+  },
+  {
+    "name": "finish_line",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/finish_line.tgs",
+    "webp_path": "models/telecrafter/finish_line.webp",
+    "custom_emoji_id": "5190851041054198505",
+    "model_id": "5190851041054198505",
+    "telegram_document_id": "5190851041054198505",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc1Hcg_B2EaP0PV991RblwWgHAALpigAChZsJSHDDfLlMzzc9HgQ"
+  },
+  {
+    "name": "high_roller",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/telecrafter/high_roller.tgs",
+    "webp_path": "models/telecrafter/high_roller.webp",
+    "custom_emoji_id": "5462925446750439372",
+    "model_id": "5462925446750439372",
+    "telegram_document_id": "5462925446750439372",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc1FW4S4cCQpyfemCB8c6OFldAALMhwACwDXQS_PULrr8bs-THgQ"
+  },
+  {
+    "name": "inventor",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/telecrafter/inventor.tgs",
+    "webp_path": "models/telecrafter/inventor.webp",
+    "custom_emoji_id": "5462914696447295608",
+    "model_id": "5462914696447295608",
+    "telegram_document_id": "5462914696447295608",
+    "telegram_file_id": "BQACAgIAAxUAAWsjc1GQcT6e990fHwEPEg_YENKqAAJ4gAAC-SvQS13iAAHAPi5Iqh4E"
+  }
+]
