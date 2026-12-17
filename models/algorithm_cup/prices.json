@@ -1,20 +1,20 @@
 {
   "backdrops": {
-    "Satin Gold": 7.69,
+    "Satin Gold": 7.65,
     "Feldgrau": 7.68,
-    "Platinum": 7.59,
+    "Platinum": 7.7,
     "Roman Silver": 7.77,
     "Battleship Grey": 7.67,
     "Navy Blue": 4.47,
     "Ivory White": 3.9,
     "Midnight Blue": 3264.0,
     "Onyx Black": 3060.0,
-    "Silver Blue": 7.68,
+    "Silver Blue": 7.6,
     "Gunmetal": 7.75,
     "Amber": 3.78,
     "Black": 5334.6,
+    "Steel Grey": 7.58,
     "Pure Gold": 7.69,
-    "Steel Grey": 7.68,
     "Old Gold": 4.2
   },
   "symbols": {
@@ -52,12 +52,12 @@
     "Mustang": 9999.0,
     "Axe": 1700.0,
     "Calm Wolf": 5000.0,
-    "Novus Ordo": 4200.0,
+    "Okami Wolf": 2180.0,
     "Moon": 12000.0,
     "Crescent": 2990.0,
-    "Okami Wolf": 2180.0,
-    "Fenrir": 2058.0,
     "Dagger": 2400.0,
+    "Fenrir": 2058.0,
+    "Novus Ordo": 4200.0,
     "Phoenix": 2450.0,
     "Lightning": 1555.0,
     "Egg": 2662.0,
@@ -68,9 +68,9 @@
     "Twin Koi": 1700.0
   },
   "models": {
-    "Bronze": 1938.0,
     "Silver": 2288.88,
+    "Bronze": 1938.0,
     "Gold": 7752.0
   },
-  "last_updated": 1797517185
+  "last_updated": 1797519778
 }
