@@ -1,0 +1,42 @@
+[
+  {
+    "name": "queen_bee",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/hell_rider/queen_bee.tgs",
+    "webp_path": "models/hell_rider/queen_bee.webp",
+    "custom_emoji_id": "5350822775940472993",
+    "model_id": "5350822775940472993",
+    "telegram_document_id": "5350822775940472993",
+    "telegram_file_id": "BQACAgIAAxUAAWsjcYsmCJBDlJtWImoKRAif-vQdAAKhYAAC9_BBSriMJ0n5lIE3HgQ"
+  },
+  {
+    "name": "dalmatian",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/hell_rider/dalmatian.tgs",
+    "webp_path": "models/hell_rider/dalmatian.webp",
+    "custom_emoji_id": "5352916946159430246",
+    "model_id": "5352916946159430246",
+    "telegram_document_id": "5352916946159430246",
+    "telegram_file_id": "BQACAgIAAxUAAWsjcYtVQ3YZhjBxYjT1up99_TwGAAJmagACmmFJSo2fHUvzoMViHgQ"
+  },
+  {
+    "name": "shockwave",
+    "rarity_percent": 2.7,
+    "tgs_path": "models/hell_rider/shockwave.tgs",
+    "webp_path": "models/hell_rider/shockwave.webp",
+    "custom_emoji_id": "5352914218855196914",
+    "model_id": "5352914218855196914",
+    "telegram_document_id": "5352914218855196914",
+    "telegram_file_id": "BQACAgIAAxUAAWsjcYusEHnGrtxDwMA2bpauGbK0AALyaAACH19JSiUVhFdRZ5BvHgQ"
+  },
+  {
+    "name": "silver_surfer",
+    "rarity_percent": 2.7,
+    "tgs_path": "models/hell_rider/silver_surfer.tgs",
+    "webp_path": "models/hell_rider/silver_surfer.webp",
+    "custom_emoji_id": "5350613430644536364",
+    "model_id": "5350613430644536364",
+    "telegram_document_id": "5350613430644536364",
+    "telegram_file_id": "BQACAgIAAxUAAWsjcYssLNArq8VkPLXycbpDiwIAAyx0AAKRMkFKCvYFP-cVz9EeBA"
+  }
+]
