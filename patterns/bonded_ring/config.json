@@ -48,6 +48,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Sakura Flower",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Twin Koi",
     "rarity_percent": 0.5
   },
@@ -74,6 +78,10 @@
   {
     "name": "Bobby Helmet",
     "rarity_percent": 0.2
+  },
+  {
+    "name": "Pirate Hat",
+    "rarity_percent": 0.5
   },
   {
     "name": "Moto Helmet",
@@ -156,6 +164,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Skull",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Lovely Kiss",
     "rarity_percent": 0.2
   },
@@ -196,6 +208,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Venetian Mask",
+    "rarity_percent": 0.4
+  },
+  {
     "name": "Dice",
     "rarity_percent": 0.4
   },
@@ -228,6 +244,10 @@
     "rarity_percent": 0.4
   },
   {
+    "name": "Carambola",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Calm Wolf",
     "rarity_percent": 0.4
   },
@@ -253,6 +273,10 @@
   },
   {
     "name": "Flower Tulip",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Avocado",
     "rarity_percent": 0.4
   },
   {
@@ -320,6 +344,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Pineapple",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Flipper",
     "rarity_percent": 0.2
   },
@@ -344,8 +372,16 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Sakura",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Polar Bear",
     "rarity_percent": 0.4
+  },
+  {
+    "name": "Hippo",
+    "rarity_percent": 0.2
   },
   {
     "name": "Cicada",
@@ -632,6 +668,10 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Eye of Horus",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Mustang",
     "rarity_percent": 0.5
   },
@@ -646,10 +686,6 @@
   {
     "name": "Hersir",
     "rarity_percent": 0.5
-  },
-  {
-    "name": "Thunderbird",
-    "rarity_percent": 0.2
   },
   {
     "name": "Thor Hammer",
@@ -676,12 +712,20 @@
     "rarity_percent": 0.5
   },
   {
+    "name": "Imperial Lion",
+    "rarity_percent": 0.2
+  },
+  {
     "name": "Jörmungandr",
     "rarity_percent": 0.5
   },
   {
     "name": "French Fries",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Black Cat",
+    "rarity_percent": 0.2
   },
   {
     "name": "Trickster Fox",
@@ -916,8 +960,8 @@
     "rarity_percent": 0.4
   },
   {
-    "name": "Yogi Shaman",
-    "rarity_percent": 0.4
+    "name": "Mayan Moth",
+    "rarity_percent": 0.2
   },
   {
     "name": "Spirit Impala",
