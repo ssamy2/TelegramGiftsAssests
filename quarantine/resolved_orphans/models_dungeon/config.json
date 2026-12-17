@@ -1,0 +1,82 @@
+[
+  {
+    "name": "ghost_light",
+    "rarity_percent": 2.7,
+    "tgs_path": "models/dungeon/ghost_light.tgs",
+    "webp_path": "models/dungeon/ghost_light.webp",
+    "custom_emoji_id": "5406820396336975599",
+    "model_id": "5406820396336975599",
+    "telegram_document_id": "5406820396336975599",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEjQZemKa2N66jeHCbhqRoUyAALvjgACgeIISzQiKtBMGYPpHgQ"
+  },
+  {
+    "name": "oracle",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/dungeon/oracle.tgs",
+    "webp_path": "models/dungeon/oracle.webp",
+    "custom_emoji_id": "5276072671199661405",
+    "model_id": "5276072671199661405",
+    "telegram_document_id": "5276072671199661405",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEiPf7ook83FJaRpxH_VqZgsAAJdjQACJGA4SYOawDbGBOhrHgQ"
+  },
+  {
+    "name": "skyrim",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/dungeon/skyrim.tgs",
+    "webp_path": "models/dungeon/skyrim.webp",
+    "custom_emoji_id": "5276241880026223503",
+    "model_id": "5276241880026223503",
+    "telegram_document_id": "5276241880026223503",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEhM7g_SDMj6j2fokCa_CEnYAAKPkwACCfo4STYk-M9_GOoLHgQ"
+  },
+  {
+    "name": "bowl_of_hygeia",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/dungeon/bowl_of_hygeia.tgs",
+    "webp_path": "models/dungeon/bowl_of_hygeia.webp",
+    "custom_emoji_id": "5237988929898058878",
+    "model_id": "5237988929898058878",
+    "telegram_document_id": "5237988929898058878",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEgFDQZ5dsTqAAFzoHTys5mAxQACfpQAAi4TsUgOCKF0BiBmQR4E"
+  },
+  {
+    "name": "prometheus",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/dungeon/prometheus.tgs",
+    "webp_path": "models/dungeon/prometheus.webp",
+    "custom_emoji_id": "5276281617063647334",
+    "model_id": "5276281617063647334",
+    "telegram_document_id": "5276281617063647334",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEhQj6XiW9w6elJU1sVYb2naAAJmmAACLR45SV-DcNsBIRAHHgQ"
+  },
+  {
+    "name": "victory",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/dungeon/victory.tgs",
+    "webp_path": "models/dungeon/victory.webp",
+    "custom_emoji_id": "5276173456902231479",
+    "model_id": "5276173456902231479",
+    "telegram_document_id": "5276173456902231479",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEhD64RVcA0VX7992WQCRWzuAAK3lQACzrs4SbEkS1JH41W_HgQ"
+  },
+  {
+    "name": "satis-fire",
+    "rarity_percent": 0.1,
+    "tgs_path": "models/dungeon/satis-fire.tgs",
+    "webp_path": "models/dungeon/satis-fire.webp",
+    "custom_emoji_id": "5280789644802299649",
+    "model_id": "5280789644802299649",
+    "telegram_document_id": "5280789644802299649",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEhVMOfDU165ywABlvcEfTCgJgACAZcAAjQiSUlgwfPE8sLe6B4E"
+  },
+  {
+    "name": "lava_lamp",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/dungeon/lava_lamp.tgs",
+    "webp_path": "models/dungeon/lava_lamp.webp",
+    "custom_emoji_id": "5283153856795023922",
+    "model_id": "5283153856795023922",
+    "telegram_document_id": "5283153856795023922",
+    "telegram_file_id": "BQACAgIAAxUAAWsjnEgqXJeyk1DIJTSuVyAOZq2HAAIymgACcYhRSUOlsuN4U_VpHgQ"
+  }
+]
