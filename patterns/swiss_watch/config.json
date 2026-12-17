@@ -96,10 +96,6 @@
     "rarity_percent": 0.2
   },
   {
-    "name": "Piñata",
-    "rarity_percent": 0.2
-  },
-  {
     "name": "Pear",
     "rarity_percent": 0.2
   },
@@ -129,10 +125,6 @@
   },
   {
     "name": "Hermit Shell",
-    "rarity_percent": 0.2
-  },
-  {
-    "name": "Coffee Bean",
     "rarity_percent": 0.2
   },
   {
@@ -306,6 +298,10 @@
   {
     "name": "Cicada",
     "rarity_percent": 0.5
+  },
+  {
+    "name": "Maple Leaf",
+    "rarity_percent": 0.2
   },
   {
     "name": "Pizza Slice",
