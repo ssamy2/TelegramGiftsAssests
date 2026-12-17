@@ -1,0 +1,702 @@
+[
+  {
+    "name": "Dollar Graffiti",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Music Skull",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Los Angeles",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Cash",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Glasses",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bone",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Key",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bubble Tea",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Sakura",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Turkey",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Cherry",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Piranha",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Musical Note",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Magic Wand",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Bunny Ears",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Monstera",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Wolf Rage",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Scorpion",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Spades",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Spanner",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Hamburger",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Lemon",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Omusubi",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Egg",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Cash Cap",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bong",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Gold",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Sun Lion",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Rain Drop",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Fehu Rune",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Greek Helmet",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Ice Cream",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Bowler Hat",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Fireman Hat",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Robin Hood",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Pro Headphones",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Ring",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Royal Crown",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Pickaxe",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Wasp",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Bread",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Trickster Fox",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Breeze",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Hard Hat",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Tricorne",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Rap Mic",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Blunt",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Basketball",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "PC Mouse",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Watermelon",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Crusader Cross",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Bascinet",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Sea Dragon",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Brass Knuckles",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Snoop Leaf",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Beretta",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Desert Eagle",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Gift Box",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Sword",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Hand of God",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Gamepad",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Kitsune Mask",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Neptune",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Gua Pi Mao",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Cocktail",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Star",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Nordic Wolf",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Thunderbird",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Mustache",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Straw Hat",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Spray Paint",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Gem",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Rocket",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Crusader",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Sprout",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Hip-Hop",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Sauron",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Toy Bucket",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Dessert",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Griffon",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Boombox",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Westside Hand",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "213",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Moon",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Cactus",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Bunny",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Cowboy Hat",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Black Bandana",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Palm Trees",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Doberman",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Clover",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Coffee Bean",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Tetsubin",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Tamagotchi",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Bicorne",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bobble Hat",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Cute Paw",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Bull of Heaven",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Hedgehog",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Octopus",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Astronaut",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Money Bag",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Thor Hammer",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Geisha Fan",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Galaxy",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Legionary",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Donut",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Snoop Collar",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Corn",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Kitsune",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Kite",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Bearskin",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Headphones",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "UZI",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Plume",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Radar",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Panty",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Crab",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Handset",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Beanie",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Sun",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Narcissus",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Owl",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Boat",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Hersir",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Obon Lantern",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Meat Leg",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Revolver",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Chest",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Birthday Cake",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Pumpkin Coach",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Head Scarf",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Snoop Logo",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Ram of Amun",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Ribeye Steak",
+    "rarity_percent": 0.6
+  },
+  {
+    "name": "Peace Dove",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Loudspeaker",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Paisley",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Swag Bandana",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Duck Face",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Rap Sign",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Maple",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Valkyrie",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Nemes",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Yo Sign",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "French Fries",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Ancient Urn",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Like",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Lion Head",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Eggplant",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Jewel",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Fleur-de-lis",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Crown",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Earflap Hat",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Pomegranate",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Moon Cross",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Flower",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Magic Vial",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Cricket Helmet",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Eye of Horus",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Wepwawet",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Magic Hat",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Lion of Babylon",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Mannaz Rune",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Unicorn",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Sharp Sword",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Full Moon",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Low Rider",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Onigiri",
+    "rarity_percent": 0.4
+  },
+  {
+    "name": "Maple Leaf",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Vinyl Record",
+    "rarity_percent": 0.5
+  },
+  {
+    "name": "Melon",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Iron Helmet",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Oak Leaf",
+    "rarity_percent": 0.7
+  },
+  {
+    "name": "Coconut",
+    "rarity_percent": 0.7
+  }
+]
