@@ -4,309 +4,519 @@
     "rarity_percent": 1.5,
     "tgs_path": "models/timeless_book/wisdom_scroll.tgs",
     "webp_path": "models/timeless_book/wisdom_scroll.webp",
-    "custom_emoji_id": "5215446815519841035",
+    "custom_emoji_id": "5990214127799246375",
     "model_id": "5215446815519841035",
     "telegram_document_id": "5215446815519841035",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXm9Se-rbqPPrdXr9fc0IgqgAAILmwACP_1gSDaCFDXr-JAtHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMm4xYtYfYKIIlXY74sH27yAAILmwACP_1gSDaCFDXr-JAtHgQ"
   },
   {
     "name": "ulysses",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/ulysses.tgs",
     "webp_path": "models/timeless_book/ulysses.webp",
-    "custom_emoji_id": "5217654716472793124",
+    "custom_emoji_id": "5990042646934985854",
     "model_id": "5217654716472793124",
     "telegram_document_id": "5217654716472793124",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnVDvAHXdwCTbNqMApqkw5gAAIkmAACUtVoSAIxQlwpCeuuHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPFVE-5wMSqR-jV6UmQfJiQAAIkmAACUtVoSAIxQlwpCeuuHgQ"
   },
   {
     "name": "froges",
     "rarity_percent": 1.0,
     "tgs_path": "models/timeless_book/froges.tgs",
     "webp_path": "models/timeless_book/froges.webp",
-    "custom_emoji_id": "5230934149761634099",
+    "custom_emoji_id": "5990057855414181167",
     "model_id": "5230934149761634099",
     "telegram_document_id": "5230934149761634099",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXl-iYtZJHVoXHNm5u4H0dURAAIzjwAC5QKYSNZ5UzYri8E3HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMCk_7W-jRtwjtlpngL0Vd_AAIzjwAC5QKYSNZ5UzYri8E3HgQ"
   },
   {
     "name": "hitchhiker",
     "rarity_percent": 1.5,
     "tgs_path": "models/timeless_book/hitchhiker.tgs",
     "webp_path": "models/timeless_book/hitchhiker.webp",
-    "custom_emoji_id": "5231008886487552880",
+    "custom_emoji_id": "5989957086891483300",
     "model_id": "5231008886487552880",
     "telegram_document_id": "5231008886487552880",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXn5gCmKo5XgNSJBtCGxQqJEAAJwkwAC3kaYSH0acFGhOPWDHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvOcwh95E2y2k_WxJDklPpISAAJwkwAC3kaYSH0acFGhOPWDHgQ"
   },
   {
     "name": "divine_comedy",
     "rarity_percent": 2.5,
     "tgs_path": "models/timeless_book/divine_comedy.tgs",
     "webp_path": "models/timeless_book/divine_comedy.webp",
-    "custom_emoji_id": "5231253304486431901",
+    "custom_emoji_id": "5990304158903705658",
     "model_id": "5231253304486431901",
     "telegram_document_id": "5231253304486431901",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkjn9BMETXnZ5qTPV_32pQCAAKdjAACKiWZSChVGYNKJJQxHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMhxBVzRnZgMEFrh7d4E6iCAAKdjAACKiWZSChVGYNKJJQxHgQ"
   },
   {
     "name": "paleontology",
     "rarity_percent": 3.5,
     "tgs_path": "models/timeless_book/paleontology.tgs",
     "webp_path": "models/timeless_book/paleontology.webp",
-    "custom_emoji_id": "5233459564761880014",
+    "custom_emoji_id": "5989812226234524515",
     "model_id": "5233459564761880014",
     "telegram_document_id": "5233459564761880014",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkhUbo0Pd7RnhsXwCoiVilpAALOlQACv_ugSHZCkCFsR7KkHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvO384QLSXhEoCLzpgV7cvlFAALOlQACv_ugSHZCkCFsR7KkHgQ"
   },
   {
     "name": "rebel_dog",
     "rarity_percent": 0.5,
     "tgs_path": "models/timeless_book/rebel_dog.tgs",
     "webp_path": "models/timeless_book/rebel_dog.webp",
-    "custom_emoji_id": "5242555021299585440",
+    "custom_emoji_id": "5990114673536540820",
     "model_id": "5242555021299585440",
     "telegram_document_id": "5242555021299585440",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnZLdPa5FyPElfbXhDs4U-oAAKgkQACBEzBSMMcK6RdmbRHHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMYG_A1LBMf_h2hR8IAAQxwdQACoJEAAgRMwUjDHCukXZm0Rx4E"
   },
   {
     "name": "billy_milligan",
     "rarity_percent": 1.5,
     "tgs_path": "models/timeless_book/billy_milligan.tgs",
     "webp_path": "models/timeless_book/billy_milligan.webp",
-    "custom_emoji_id": "5242710280072369164",
+    "custom_emoji_id": "5990184750222942443",
     "model_id": "5242710280072369164",
     "telegram_document_id": "5242710280072369164",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmcyFvOytd3Ib5wtMwsn9uHAAIMlAACOdnBSOeIjj-L0KOQHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNGsQhUoa9idIazITaoCGxVAAIMlAACOdnBSOeIjj-L0KOQHgQ"
   },
   {
     "name": "fairy_tales",
     "rarity_percent": 1.0,
     "tgs_path": "models/timeless_book/fairy_tales.tgs",
     "webp_path": "models/timeless_book/fairy_tales.webp",
-    "custom_emoji_id": "5244649938842849296",
+    "custom_emoji_id": "5990103991952874915",
     "model_id": "5244649938842849296",
     "telegram_document_id": "5244649938842849296",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnhTNBHGyiHJ2hejMPWw0KgAAIQkAACVb3ISAs96ywhi1osHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPvDHCwfIsl0CDNhi_mMIxKAAIQkAACVb3ISAs96ywhi1osHgQ"
   },
   {
     "name": "pirate_tales",
     "rarity_percent": 2.5,
     "tgs_path": "models/timeless_book/pirate_tales.tgs",
     "webp_path": "models/timeless_book/pirate_tales.webp",
-    "custom_emoji_id": "5244734781626812258",
+    "custom_emoji_id": "5990102583203601870",
     "model_id": "5244734781626812258",
     "telegram_document_id": "5244734781626812258",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmJot2pgOX8So7nWgeR3yLtAAJihwACfwrJSKCFUFe5d_qEHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvObBcoFD2XZFmRSGM5wDvJHAAJihwACfwrJSKCFUFe5d_qEHgQ"
   },
   {
     "name": "rocket_science",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/rocket_science.tgs",
     "webp_path": "models/timeless_book/rocket_science.webp",
-    "custom_emoji_id": "5244747627873999685",
+    "custom_emoji_id": "5990286480818314579",
     "model_id": "5244747627873999685",
     "telegram_document_id": "5244747627873999685",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkqsTxKoPxpqQABXgLB_XLyFwACRZsAAi4WyUhLreM8PIN8jx4E"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPL9Yo5prgh50OV-SiPtA-xAAJFmwACLhbJSEut4zw8g3yPHgQ"
   },
   {
     "name": "journal_1",
     "rarity_percent": 0.5,
     "tgs_path": "models/timeless_book/journal_1.tgs",
     "webp_path": "models/timeless_book/journal_1.webp",
-    "custom_emoji_id": "5244772676123270471",
+    "custom_emoji_id": "5989939614964527071",
     "model_id": "5244772676123270471",
     "telegram_document_id": "5244772676123270471",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnCoKcfXcpIydyqEqndZ7fYAAJHnQAC9izJSOXkWj1u_QbgHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvOy6qwoSVWJdwP38B3qQ48SAAJHnQAC9izJSOXkWj1u_QbgHgQ"
   },
   {
     "name": "crystal_tome",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/crystal_tome.tgs",
     "webp_path": "models/timeless_book/crystal_tome.webp",
-    "custom_emoji_id": "5244863909818571734",
+    "custom_emoji_id": "5990011207774380719",
     "model_id": "5244863909818571734",
     "telegram_document_id": "5244863909818571734",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXm1QdXSAAGx2td1HhZf8X7g_wAC1psAAvB_yUggVl-FaxAJQh4E"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvP9L9ELGVDm73bJ-fOIOfgaAALWmwAC8H_JSCBWX4VrEAlCHgQ"
   },
   {
     "name": "animator",
     "rarity_percent": 2.5,
     "tgs_path": "models/timeless_book/animator.tgs",
     "webp_path": "models/timeless_book/animator.webp",
-    "custom_emoji_id": "5244984929112068573",
+    "custom_emoji_id": "5990217946025174043",
     "model_id": "5244984929112068573",
     "telegram_document_id": "5244984929112068573",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmM82bnMlITIScE6VQQmeGHAALdkQACAe7JSLOJj26G26aDHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvOUvhtlT5N56crcw5_1EyWuAALdkQACAe7JSLOJj26G26aDHgQ"
   },
   {
     "name": "unfinished",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/unfinished.tgs",
     "webp_path": "models/timeless_book/unfinished.webp",
-    "custom_emoji_id": "5249381781622267019",
+    "custom_emoji_id": "5990148075497202780",
     "model_id": "5249381781622267019",
     "telegram_document_id": "5249381781622267019",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnVjh8k0rebh3b8cIpyVVHNAAKLnAAC64zZSEDtQDWHBTw6HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMvnLMfmaGyUiZF2wpquEkvAAKLnAAC64zZSEDtQDWHBTw6HgQ"
   },
   {
     "name": "tom’s_diary",
     "rarity_percent": 0.5,
     "tgs_path": "models/timeless_book/tom’s_diary.tgs",
     "webp_path": "models/timeless_book/tom’s_diary.webp",
-    "custom_emoji_id": "5251692066005622307",
+    "custom_emoji_id": "5990285480090934972",
     "model_id": "5251692066005622307",
     "telegram_document_id": "5251692066005622307",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXlUvOQ0MIyhnFf_KAiH47_dAAIjngACHMLhSFZ_a8hJK8u5HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNWDacWu7ToWSHZOPvNltHqAAIjngACHMLhSFZ_a8hJK8u5HgQ"
   },
   {
     "name": "clay_tablets",
     "rarity_percent": 3.0,
     "tgs_path": "models/timeless_book/clay_tablets.tgs",
     "webp_path": "models/timeless_book/clay_tablets.webp",
-    "custom_emoji_id": "5253468614803100521",
+    "custom_emoji_id": "5990175949834953063",
     "model_id": "5253468614803100521",
     "telegram_document_id": "5253468614803100521",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmrFBct41mNuZMjTNPWm8YTAAJpkwAC3xHoSHnMfpz-6zULHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvOKhFJQC7B96Dipi4s9WKzcAAJpkwAC3xHoSHnMfpz-6zULHgQ"
   },
   {
     "name": "cookbook",
     "rarity_percent": 3.5,
     "tgs_path": "models/timeless_book/cookbook.tgs",
     "webp_path": "models/timeless_book/cookbook.webp",
-    "custom_emoji_id": "5258027056867874336",
+    "custom_emoji_id": "5990235456606839292",
     "model_id": "5258027056867874336",
     "telegram_document_id": "5258027056867874336",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmBuGAdnzcgVm6m-nxxKMEYAAIglgACwEP4SHW_cMn3Hwj1HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPBU4cemXOvnuq4332nuyPGAAIglgACwEP4SHW_cMn3Hwj1HgQ"
   },
   {
     "name": "death_note",
     "rarity_percent": 0.1,
     "tgs_path": "models/timeless_book/death_note.tgs",
     "webp_path": "models/timeless_book/death_note.webp",
-    "custom_emoji_id": "5258138317995677843",
+    "custom_emoji_id": "5990201315911803285",
     "model_id": "5258138317995677843",
     "telegram_document_id": "5258138317995677843",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkna0ChkfmslNPIJFE6TpZtAAKTmAAC8aj4SFNsj1bpcvBxHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPKmbmniquZmFvIN3kV-NgWAAKTmAAC8aj4SFNsj1bpcvBxHgQ"
   },
   {
     "name": "anatomy",
     "rarity_percent": 2.5,
     "tgs_path": "models/timeless_book/anatomy.tgs",
     "webp_path": "models/timeless_book/anatomy.webp",
-    "custom_emoji_id": "5258214695399101101",
+    "custom_emoji_id": "5990226918211854411",
     "model_id": "5258214695399101101",
     "telegram_document_id": "5258214695399101101",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkijyN_faHplVIadkaPdcQVAAKtkgACaO74SN0zlAWhQa8LHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMxULOkDJjw6Ac7mfOHwZFqAAKtkgACaO74SN0zlAWhQa8LHgQ"
   },
   {
     "name": "fahrenheit_451",
     "rarity_percent": 1.0,
     "tgs_path": "models/timeless_book/fahrenheit_451.tgs",
     "webp_path": "models/timeless_book/fahrenheit_451.webp",
-    "custom_emoji_id": "5275978963603198403",
+    "custom_emoji_id": "5990323365997452463",
     "model_id": "5275978963603198403",
     "telegram_document_id": "5275978963603198403",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnXRcY1Mny8KdiwonZxIYClAALDkQAC6go4SbiLqTxyoYppHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMFoM3ryhSSk4C6QIYoPb1nAALDkQAC6go4SbiLqTxyoYppHgQ"
   },
   {
     "name": "burn_book",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/burn_book.tgs",
     "webp_path": "models/timeless_book/burn_book.webp",
-    "custom_emoji_id": "5278351963099008923",
+    "custom_emoji_id": "5989800346354983254",
     "model_id": "5278351963099008923",
     "telegram_document_id": "5278351963099008923",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmTxIuHYrykmbw3wjtAaVyWAAKbjwACJXlASSoFmkGl6qmMHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPB5_vNryLIhdn3BY-67Y31AAKbjwACJXlASSoFmkGl6qmMHgQ"
   },
   {
     "name": "lord_of_flies",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/lord_of_flies.tgs",
     "webp_path": "models/timeless_book/lord_of_flies.webp",
-    "custom_emoji_id": "5278437733595909100",
+    "custom_emoji_id": "5989880915646488073",
     "model_id": "5278437733595909100",
     "telegram_document_id": "5278437733595909100",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkpEYJwP6s18m1oifHdA7IBAALsiwACJ8dASUVC90E_QZn4HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNUKdiDGVQ1vJn2BFUfN-lQAALsiwACJ8dASUVC90E_QZn4HgQ"
   },
   {
     "name": "astrology",
     "rarity_percent": 1.5,
     "tgs_path": "models/timeless_book/astrology.tgs",
     "webp_path": "models/timeless_book/astrology.webp",
-    "custom_emoji_id": "5278527945088996503",
+    "custom_emoji_id": "5989826429691370856",
     "model_id": "5278527945088996503",
     "telegram_document_id": "5278527945088996503",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkpNVu1vKMUXTiDmaP9cPKjAAKXlAACMxlBSQ_iKFciybQpHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvN4LbIZqJprL3UpuV8U7_N6AAKXlAACMxlBSQ_iKFciybQpHgQ"
   },
   {
     "name": "lovecraft",
     "rarity_percent": 1.0,
     "tgs_path": "models/timeless_book/lovecraft.tgs",
     "webp_path": "models/timeless_book/lovecraft.webp",
-    "custom_emoji_id": "5278546233059737841",
+    "custom_emoji_id": "5989860609041114763",
     "model_id": "5278546233059737841",
     "telegram_document_id": "5278546233059737841",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmCA60mJPAYFsqz2r1P97x0AALxgAAC1SlBSe_0s5kNV4U5HgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNKAVofEP-TYVgOKynafNaUAALxgAAC1SlBSe_0s5kNV4U5HgQ"
   },
   {
     "name": "academic",
     "rarity_percent": 3.5,
     "tgs_path": "models/timeless_book/academic.tgs",
     "webp_path": "models/timeless_book/academic.webp",
-    "custom_emoji_id": "5287334436227030398",
+    "custom_emoji_id": "5989923560376769744",
     "model_id": "5287334436227030398",
     "telegram_document_id": "5287334436227030398",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmY6jUBY1_Xb_Wuk3HwWAwoAAJ-nQACqGJgSXLJvgtMIbMtHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvP_3iekROoIrQ-vJ7It_kUvAAJ-nQACqGJgSXLJvgtMIbMtHgQ"
   },
   {
     "name": "evidence",
     "rarity_percent": 0.5,
     "tgs_path": "models/timeless_book/evidence.tgs",
     "webp_path": "models/timeless_book/evidence.webp",
-    "custom_emoji_id": "5287420095054779073",
+    "custom_emoji_id": "5990203708208587205",
     "model_id": "5287420095054779073",
     "telegram_document_id": "5287420095054779073",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXka7co7jtjSvfAdFwuVGPPLAALBkgACkLBgSeImcax7zD6hHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPMT8h_Lfs9Sy7HuhGiSCj-AALBkgACkLBgSeImcax7zD6hHgQ"
   },
   {
     "name": "geometry",
     "rarity_percent": 3.5,
     "tgs_path": "models/timeless_book/geometry.tgs",
     "webp_path": "models/timeless_book/geometry.webp",
-    "custom_emoji_id": "5287437798909975878",
+    "custom_emoji_id": "5990027756283371835",
     "model_id": "5287437798909975878",
     "telegram_document_id": "5287437798909975878",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkxrqS-WQ3Rlgut4GzLSF9WAAJGnQACqsBgSe0NS7ArHjpfHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvO44bmNHkDu9QRaP8wCvfPmAAJGnQACqsBgSe0NS7ArHjpfHgQ"
   },
   {
     "name": "animal_friends",
     "rarity_percent": 3.5,
     "tgs_path": "models/timeless_book/animal_friends.tgs",
     "webp_path": "models/timeless_book/animal_friends.webp",
-    "custom_emoji_id": "5287708231525767121",
+    "custom_emoji_id": "5990163537379467807",
     "model_id": "5287708231525767121",
     "telegram_document_id": "5287708231525767121",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXmc2ncQc9Q-FQRaR-CEfadUAALRlwACn7ZhSRViCc92dq6SHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMhLXzDLS-hpk19gIBYl-5oAALRlwACn7ZhSRViCc92dq6SHgQ"
   },
   {
     "name": "unipedia",
     "rarity_percent": 2.5,
     "tgs_path": "models/timeless_book/unipedia.tgs",
     "webp_path": "models/timeless_book/unipedia.webp",
-    "custom_emoji_id": "5287767119822361737",
+    "custom_emoji_id": "5989986893964517078",
     "model_id": "5287767119822361737",
     "telegram_document_id": "5287767119822361737",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXkAASnT7T8McHpYfIibPLtBVQACiZQAAi7sYUnEXZH7ruOgJh4E"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvO8GxNLLuEEJ2YUPgRy3B36AAKJlAACLuxhScRdkfuu46AmHgQ"
   },
   {
     "name": "mystique",
     "rarity_percent": 2.0,
     "tgs_path": "models/timeless_book/mystique.tgs",
     "webp_path": "models/timeless_book/mystique.webp",
-    "custom_emoji_id": "5296264987495404686",
+    "custom_emoji_id": "5990067952882294504",
     "model_id": "5296264987495404686",
     "telegram_document_id": "5296264987495404686",
-    "telegram_file_id": "BQACAgIAAxUAAWr9FXnabat1jU_WEZUdGevoBxcPAAKOlAAC8hyASR_4ch_bOzqLHgQ"
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNjT99-tddiurrzJANf2omLAAKOlAAC8hyASR_4ch_bOzqLHgQ"
+  },
+  {
+    "name": "dragon_age",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/timeless_book/dragon_age.tgs",
+    "webp_path": "models/timeless_book/dragon_age.webp",
+    "custom_emoji_id": "5990282632527619022",
+    "model_id": "5296450684701418622",
+    "telegram_document_id": "5296450684701418622",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNkyUK8g_boK4T3oA-Qwy-QAAJ-pAAC1sWASdJuS2G9DNCWHgQ"
+  },
+  {
+    "name": "alphabet",
+    "rarity_percent": 3.5,
+    "tgs_path": "models/timeless_book/alphabet.tgs",
+    "webp_path": "models/timeless_book/alphabet.webp",
+    "custom_emoji_id": "5989988070785557278",
+    "model_id": "5296677201276609772",
+    "telegram_document_id": "5296677201276609772",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNTAqhlKqufEhWeHrtL4o19AALspAAC2pOBSVMQZJDWMPY7HgQ"
+  },
+  {
+    "name": "token_vault",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/timeless_book/token_vault.tgs",
+    "webp_path": "models/timeless_book/token_vault.webp",
+    "custom_emoji_id": "5990105117234307787",
+    "model_id": "5296782041428302422",
+    "telegram_document_id": "5296782041428302422",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvM7bBLiezGIrzmsUw1zo4rOAAJWmgACNPOBST8CGemxaVGlHgQ"
+  },
+  {
+    "name": "the_ledger",
+    "rarity_percent": 0.2,
+    "tgs_path": "models/timeless_book/the_ledger.tgs",
+    "webp_path": "models/timeless_book/the_ledger.webp",
+    "custom_emoji_id": "5990122430247476784",
+    "model_id": "5298610417596140879",
+    "telegram_document_id": "5298610417596140879",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPd06dizd2M7pWXQRpW0yvrAAJPjQACGnKISSmf6oQ821ffHgQ"
+  },
+  {
+    "name": "herbarium",
+    "rarity_percent": 3.5,
+    "tgs_path": "models/timeless_book/herbarium.tgs",
+    "webp_path": "models/timeless_book/herbarium.webp",
+    "custom_emoji_id": "5990109468036179084",
+    "model_id": "5298792738957861012",
+    "telegram_document_id": "5298792738957861012",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPs4HlD3U5G1-kzMB5smptRAAKUoAAC7BeJScl1jVJE1q6HHgQ"
+  },
+  {
+    "name": "big_brother",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/timeless_book/big_brother.tgs",
+    "webp_path": "models/timeless_book/big_brother.webp",
+    "custom_emoji_id": "5990104215291174650",
+    "model_id": "5305521075809983116",
+    "telegram_document_id": "5305521075809983116",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNxGh0R8p3AM8SwYn1G6TX1AAKMmgACT_-gSXL4QOc9HtY-HgQ"
+  },
+  {
+    "name": "voodoo",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/timeless_book/voodoo.tgs",
+    "webp_path": "models/timeless_book/voodoo.webp",
+    "custom_emoji_id": "5990022499243399812",
+    "model_id": "5323346882305493484",
+    "telegram_document_id": "5323346882305493484",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvO4AAFFIx2wtGDuUmeZdubh0QAC7IkAAslT4Elj2BqoJm3dvR4E"
+  },
+  {
+    "name": "monster_book",
+    "rarity_percent": 1.0,
+    "tgs_path": "models/timeless_book/monster_book.tgs",
+    "webp_path": "models/timeless_book/monster_book.webp",
+    "custom_emoji_id": "5989932493908746388",
+    "model_id": "5323390407504070048",
+    "telegram_document_id": "5323390407504070048",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNHYFQiGwxMab3rfxV5VFLGAAKghQACX3vgSeW641B8clAbHgQ"
+  },
+  {
+    "name": "kamasutra",
+    "rarity_percent": 0.5,
+    "tgs_path": "models/timeless_book/kamasutra.tgs",
+    "webp_path": "models/timeless_book/kamasutra.webp",
+    "custom_emoji_id": "5989810529722442209",
+    "model_id": "5323499310694831163",
+    "telegram_document_id": "5323499310694831163",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNlmgJQ-fKqcnK3sInNG75PAAI7lAACa97gSflBg7UAATPsch4E"
+  },
+  {
+    "name": "e-reader",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/timeless_book/e-reader.tgs",
+    "webp_path": "models/timeless_book/e-reader.webp",
+    "custom_emoji_id": "5989903773462437777",
+    "model_id": "5393499254620722876",
+    "telegram_document_id": "5393499254620722876",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvN0KPEeCD0Nbt9_-x6L-0wlAAK8lgAC_47ZSsyFleYqhXzIHgQ"
+  },
+  {
+    "name": "liberty_scroll",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/timeless_book/liberty_scroll.tgs",
+    "webp_path": "models/timeless_book/liberty_scroll.webp",
+    "custom_emoji_id": "5989821254255779736",
+    "model_id": "5395516562104945993",
+    "telegram_document_id": "5395516562104945993",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvO1vbxgEgIYQ7SNrC94nLyZAAJJjQACurngSqvFEsa0LHSoHgQ"
+  },
+  {
+    "name": "tiny_kingdom",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/timeless_book/tiny_kingdom.tgs",
+    "webp_path": "models/timeless_book/tiny_kingdom.webp",
+    "custom_emoji_id": "5990042707064528500",
+    "model_id": "5447145792739515951",
+    "telegram_document_id": "5447145792739515951",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNi5A-wHqDY0iVr7ImkS7U2AAIvngACPSaYSx-rz3wyFreWHgQ"
+  },
+  {
+    "name": "shakespeare",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/timeless_book/shakespeare.tgs",
+    "webp_path": "models/timeless_book/shakespeare.webp",
+    "custom_emoji_id": "5990146370395184460",
+    "model_id": "5449373033930200440",
+    "telegram_document_id": "5449373033930200440",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvN5X9C1FJq_yYbyuRp0i6GEAAJ4lQAC5w-gS8Vg_1tAt7KmHgQ"
+  },
+  {
+    "name": "love_story",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/timeless_book/love_story.tgs",
+    "webp_path": "models/timeless_book/love_story.webp",
+    "custom_emoji_id": "5990191875573686868",
+    "model_id": "5449423998012138743",
+    "telegram_document_id": "5449423998012138743",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPmyioZ2YIXigABxolayBIgIgAC96QAAkE-oEtM-qGE0PrHtB4E"
+  },
+  {
+    "name": "songbook",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/timeless_book/songbook.tgs",
+    "webp_path": "models/timeless_book/songbook.webp",
+    "custom_emoji_id": "5990004859812716518",
+    "model_id": "5449585591861677063",
+    "telegram_document_id": "5449585591861677063",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNhq-T0GlDob0lRBv1sp4gTAAIHjAACOdGgSzPBLzvTCm4pHgQ"
+  },
+  {
+    "name": "crazy_book",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/timeless_book/crazy_book.tgs",
+    "webp_path": "models/timeless_book/crazy_book.webp",
+    "custom_emoji_id": "5990002007954433537",
+    "model_id": "5449600203340422880",
+    "telegram_document_id": "5449600203340422880",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvMVdRMweKJR5FR6kHYzvvBQAALgngACg96gS2E7qIEZq1InHgQ"
+  },
+  {
+    "name": "chemistry",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/timeless_book/chemistry.tgs",
+    "webp_path": "models/timeless_book/chemistry.webp",
+    "custom_emoji_id": "5989890927215255508",
+    "model_id": "5449646971239305476",
+    "telegram_document_id": "5449646971239305476",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvNqXmZVXTiR4B7xj8NFhAY8AAIEkQACDAmhS8I3IR4tnjICHgQ"
+  },
+  {
+    "name": "metro",
+    "rarity_percent": 1.5,
+    "tgs_path": "models/timeless_book/metro.tgs",
+    "webp_path": "models/timeless_book/metro.webp",
+    "custom_emoji_id": "5990247409500823902",
+    "model_id": "5449718190387008347",
+    "telegram_document_id": "5449718190387008347",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvM96E9AgAcUSvKsSfwVa5GFAAJbkwAC0kmhS6AGcYGUVLPIHgQ"
+  },
+  {
+    "name": "secret_chapter",
+    "rarity_percent": 2.0,
+    "tgs_path": "models/timeless_book/secret_chapter.tgs",
+    "webp_path": "models/timeless_book/secret_chapter.webp",
+    "custom_emoji_id": "5989806672841809270",
+    "model_id": "5449836645585033545",
+    "telegram_document_id": "5449836645585033545",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvN2AAE4vbdrjF4csd61SHfoEQACSZkAAo61oUt76zYOVlzTnR4E"
+  },
+  {
+    "name": "ice_nine",
+    "rarity_percent": 3.0,
+    "tgs_path": "models/timeless_book/ice_nine.tgs",
+    "webp_path": "models/timeless_book/ice_nine.webp",
+    "custom_emoji_id": "5990284638277345052",
+    "model_id": "5449885573852468231",
+    "telegram_document_id": "5449885573852468231",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvOICvEUITNy0fbSAAH0T3unSQACB5QAAg7ioUuP5I34WBfXax4E"
+  },
+  {
+    "name": "secret_files",
+    "rarity_percent": 2.5,
+    "tgs_path": "models/timeless_book/secret_files.tgs",
+    "webp_path": "models/timeless_book/secret_files.webp",
+    "custom_emoji_id": "5989863108712079314",
+    "model_id": "5449888490135263403",
+    "telegram_document_id": "5449888490135263403",
+    "telegram_file_id": "BQACAgIAAxUAAWskHvPNz7peoR7xBD09CzjA6grbAAKrmAACteShS186x9pyJaWEHgQ"
   }
 ]
